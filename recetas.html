@@ -223,19 +223,22 @@ footer{background:#111009;padding:60px 0 28px}
 
 <div class="rec-filters">
   <div class="container">
-    <div class="rec-filters-inner"><button class="rec-filter-btn active" onclick="filterRec('all',this)">Todas</button>
-<button class="rec-filter-btn" onclick="filterRec('almuerzo',this)">Almuerzo</button>
-<button class="rec-filter-btn" onclick="filterRec('entrada',this)">Entrada</button>
-<button class="rec-filter-btn" onclick="filterRec('guarnicion',this)">Guarnición</button>
-<button class="rec-filter-btn" onclick="filterRec('parrilla',this)">Parrilla</button>
-<button class="rec-filter-btn" onclick="filterRec('pizzas',this)">Pizzas</button>
-<button class="rec-filter-btn" onclick="filterRec('reposteria',this)">Repostería</button></div>
+    <div class="rec-filters-inner"><button class="rec-filter-btn active" onclick="filterRec('all',this)">Todas</button><button class="rec-filter-btn" onclick="filterRec('desayunos-meriendas',this)">Desayunos y meriendas</button><button class="rec-filter-btn" onclick="filterRec('almuerzos-cenas',this)">Almuerzos y cenas</button></div>
   </div>
 </div>
 
+<div class="especiales-banner fi" style="background:var(--dark2);padding:28px 0">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
+    <div>
+      <div class="page-hero-eyebrow" style="margin-bottom:6px">Navidad · Reyes · Pascua · Fiestas Patrias · Día de los Ñoquis</div>
+      <div style="font-family:'Roboto Slab',serif;font-weight:700;color:#fff;font-size:18px">¿Buscás algo para una fecha especial?</div>
+    </div>
+    <a href="recetas-especiales.html" class="btn btn-naranja btn-sm">Ver recetas para fechas especiales &#8594;</a>
+  </div>
+</div>
 <div class="rec-grid-wrap">
   <div class="container">
-    <div class="rec-grid" id="recGrid"><div class="rec-card fi" data-cat="almuerzo">
+    <div class="rec-grid" id="recGrid"><div class="rec-card fi" data-cat="almuerzos-cenas">
   <div class="rec-img">
     <img src="assets/img/recetas/receta-pollo-pimenton.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
@@ -256,7 +259,7 @@ footer{background:#111009;padding:60px 0 28px}
     </div>
   </div>
 </div>
-<div class="rec-card fi" data-cat="reposteria">
+<div class="rec-card fi" data-cat="desayunos-meriendas">
   <div class="rec-img">
     <img src="assets/img/recetas/receta-budin-coco.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
@@ -277,9 +280,9 @@ footer{background:#111009;padding:60px 0 28px}
     </div>
   </div>
 </div>
-<div class="rec-card fi" data-cat="parrilla">
-  <div class="rec-img" style="background:linear-gradient(135deg,#3A6B2A 0%,#888B59 100%)">
-    <span class="rec-img-ph">IMG_CHIMICHURRI_ASADO</span>
+<div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-chimichurri.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
       <div class="rec-tags"><span class="rec-tag">Asado</span><span class="rec-tag">Parrilla</span><span class="rec-tag rec-tag-prod">Chimichurri Deshidratado</span><span class="rec-tag rec-tag-prod">Aji Molido</span></div>
     </div>
@@ -298,7 +301,7 @@ footer{background:#111009;padding:60px 0 28px}
     </div>
   </div>
 </div>
-<div class="rec-card fi" data-cat="guarnicion">
+<div class="rec-card fi" data-cat="almuerzos-cenas">
   <div class="rec-img">
     <img src="assets/img/recetas/receta-pure-papas.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
@@ -319,7 +322,7 @@ footer{background:#111009;padding:60px 0 28px}
     </div>
   </div>
 </div>
-<div class="rec-card fi" data-cat="entrada">
+<div class="rec-card fi" data-cat="almuerzos-cenas">
   <div class="rec-img">
     <img src="assets/img/recetas/receta-sopa-esparragos.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
@@ -340,7 +343,7 @@ footer{background:#111009;padding:60px 0 28px}
     </div>
   </div>
 </div>
-<div class="rec-card fi" data-cat="pizzas">
+<div class="rec-card fi" data-cat="almuerzos-cenas">
   <div class="rec-img">
     <img src="assets/img/recetas/receta-pizza.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
     <div class="rec-img-overlay">
@@ -358,6 +361,446 @@ footer{background:#111009;padding:60px 0 28px}
     <div class="rec-footer">
       <div class="rec-footer-prods"><span class="rec-prod-chip">Adobo para Pizzas</span><span class="rec-prod-chip">Orégano</span></div>
       <a href="receta-adobo-pizza.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-tostadas-palta-pimenton.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Desayuno</span><span class="rec-tag">Rápido</span><span class="rec-tag rec-tag-prod">Pimentón Ahumado</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 porciones</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Tostadas de palta con pimentón ahumado y semillas</div>
+    <div class="rec-excerpt">Una tostada de palta clásica se transforma con un toque de Pimentón Ahumado y semillas tostadas. El desayuno perfecto para empezar bien el día.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Pimentón Ahumado</span></div>
+      <a href="receta-tostadas-palta-pimenton.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-panqueques-avena-canela-pasas.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Desayuno</span><span class="rec-tag">Saludable</span><span class="rec-tag rec-tag-prod">Canela Molida</span><span class="rec-tag rec-tag-prod">Pasas de Uva Sultanina</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>20 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>4 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Panqueques de avena con canela y pasas</div>
+    <div class="rec-excerpt">Panqueques esponjosos de avena, perfumados con canela molida y pasas de uva sultanina. Ideales para un desayuno nutritivo y con dulzor natural.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Canela Molida</span><span class="rec-prod-chip">Pasas de Uva Sultanina</span></div>
+      <a href="receta-panqueques-avena-canela-pasas.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-budin-chocolate-cacao.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Chocolate</span><span class="rec-tag rec-tag-prod">Alimento de Cacao</span><span class="rec-tag rec-tag-prod">Polvo para Hornear</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>50 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>8 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Budín de chocolate con alimento de cacao</div>
+    <div class="rec-excerpt">Un budín húmedo e intenso en sabor a chocolate, gracias al alimento de cacao. Perfecto para la merienda con una taza de café o té.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Alimento de Cacao</span><span class="rec-prod-chip">Polvo para Hornear</span></div>
+      <a href="receta-budin-chocolate-cacao.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-bizcochuelo-vainilla-mate.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Clásico</span><span class="rec-tag rec-tag-prod">Extracto de Vainilla</span><span class="rec-tag rec-tag-prod">Polvo para Hornear</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>45 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>10 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Bizcochuelo de vainilla para la mesa del mate</div>
+    <div class="rec-excerpt">El bizcochuelo de siempre, con el aroma inconfundible del extracto de vainilla. Se corta en rebanadas y acompaña cualquier mate o café de la tarde.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Extracto de Vainilla</span><span class="rec-prod-chip">Polvo para Hornear</span></div>
+      <a href="receta-bizcochuelo-vainilla-mate.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-huevos-revueltos-provenzal.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Desayuno</span><span class="rec-tag">Rápido</span><span class="rec-tag rec-tag-prod">Provenzal Deshidratado</span><span class="rec-tag rec-tag-prod">Pimienta Negra Molida</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>8 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 porciones</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Huevos revueltos con provenzal y pimienta negra</div>
+    <div class="rec-excerpt">Un desayuno salado resuelto en minutos. El provenzal deshidratado y la pimienta negra molida le dan personalidad a los huevos de todos los días.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Provenzal Deshidratado</span><span class="rec-prod-chip">Pimienta Negra Molida</span></div>
+      <a href="receta-huevos-revueltos-provenzal.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-scones-queso-oregano.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Salado</span><span class="rec-tag rec-tag-prod">Orégano</span><span class="rec-tag rec-tag-prod">Ajo en Polvo</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>35 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>12 unidades</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Scones de queso con orégano y ajo en polvo</div>
+    <div class="rec-excerpt">Scones salados, tiernos por dentro y dorados por fuera, con orégano y ajo en polvo. Ideales para la merienda o para acompañar una sopa.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Orégano</span><span class="rec-prod-chip">Ajo en Polvo</span></div>
+      <a href="receta-scones-queso-oregano.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-flan-casero-vainilla.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Postre</span><span class="rec-tag rec-tag-prod">Flan Vainilla</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15 min + heladera</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>6 porciones</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Flan casero de vainilla con dulce de leche</div>
+    <div class="rec-excerpt">El postre de toda la vida, resuelto en minutos con flan vainilla. Cremoso, suave y listo para compartir con dulce de leche o crema.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Flan Vainilla</span></div>
+      <a href="receta-flan-casero-vainilla.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-gelatina-frutilla-frutas.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Para chicos</span><span class="rec-tag rec-tag-prod">Gelatina Frutilla</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min + heladera</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>6 porciones</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Gelatina de frutilla con frutas frescas</div>
+    <div class="rec-excerpt">Una merienda fresca y colorida para toda la familia, con gelatina frutilla y fruta de estación picada.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Gelatina Frutilla</span></div>
+      <a href="receta-gelatina-frutilla-frutas.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-alfajores-maicena-coco.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Clásico</span><span class="rec-tag rec-tag-prod">Fécula de Maíz</span><span class="rec-tag rec-tag-prod">Coco Rallado</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>50 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>15 unidades</span>
+      <span>Intermedio</span>
+    </div>
+    <div class="rec-title">Alfajores de maicena con coco rallado</div>
+    <div class="rec-excerpt">Los clásicos alfajores de maicena, rellenos de dulce de leche y rebozados en coco rallado. Tiernos, suaves y perfectos para la merienda.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Fécula de Maíz</span><span class="rec-prod-chip">Coco Rallado</span></div>
+      <a href="receta-alfajores-maicena-coco.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-pan-dulce-especiado.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Fiestas</span><span class="rec-tag rec-tag-prod">Canela en Rama</span><span class="rec-tag rec-tag-prod">Clavo de Olor Molido</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>3 h (con leudado)</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>1 pan dulce</span>
+      <span>Intermedio</span>
+    </div>
+    <div class="rec-title">Pan dulce especiado con canela y clavo de olor</div>
+    <div class="rec-excerpt">El pan dulce de las fiestas, perfumado con canela en rama y clavo de olor molido, bien cargado de pasas de uva sultanina.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Canela en Rama</span><span class="rec-prod-chip">Clavo de Olor Molido</span></div>
+      <a href="receta-pan-dulce-especiado.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-licuado-banana-canela.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Desayuno</span><span class="rec-tag">Rápido</span><span class="rec-tag rec-tag-prod">Canela Molida</span><span class="rec-tag rec-tag-prod">Nuez Moscada Molida</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>5 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 vasos</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Licuado de banana con canela y nuez moscada</div>
+    <div class="rec-excerpt">Un licuado cremoso para arrancar el día, con el toque cálido de la canela molida y una pizca de nuez moscada molida.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Canela Molida</span><span class="rec-prod-chip">Nuez Moscada Molida</span></div>
+      <a href="receta-licuado-banana-canela.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-milanesas-condimento-empanadas.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Almuerzo</span><span class="rec-tag">Clásico</span><span class="rec-tag rec-tag-prod">Condimento p/Empanadas</span><span class="rec-tag rec-tag-prod">Ajo Granulado</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>30 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>4 personas</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Milanesas con condimento para empanadas y ajo granulado</div>
+    <div class="rec-excerpt">Las milanesas de siempre, con un condimento diferente. El condimento p/empanadas y el ajo granulado le dan un perfil de sabor especiado al pan rallado.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Condimento p/Empanadas</span><span class="rec-prod-chip">Ajo Granulado</span></div>
+      <a href="receta-milanesas-condimento-empanadas.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-tarta-verduras-queso-oregano.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Cena</span><span class="rec-tag">Vegetariano</span><span class="rec-tag rec-tag-prod">Orégano</span><span class="rec-tag rec-tag-prod">Perejil Deshidratado</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>50 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>6 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Tarta de verduras con queso y orégano</div>
+    <div class="rec-excerpt">Una tarta liviana y sabrosa, con las verduras de siempre realzadas por orégano y perejil deshidratado.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Orégano</span><span class="rec-prod-chip">Perejil Deshidratado</span></div>
+      <a href="receta-tarta-verduras-queso-oregano.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-guiso-lentejas-laurel.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Cena</span><span class="rec-tag">Invierno</span><span class="rec-tag rec-tag-prod">Condimento p/Guiso y Tallarines</span><span class="rec-tag rec-tag-prod">Laurel en Hojas</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>1 h</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>6 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Guiso de lentejas con condimento para guiso y laurel</div>
+    <div class="rec-excerpt">Un guiso reconfortante para los días fríos, con el sabor de siempre gracias al condimento p/guiso y tallarines y las hojas de laurel.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Condimento p/Guiso y Tallarines</span><span class="rec-prod-chip">Laurel en Hojas</span></div>
+      <a href="receta-guiso-lentejas-laurel.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-pescado-horno-condimento-pescados.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Cena</span><span class="rec-tag">Liviano</span><span class="rec-tag rec-tag-prod">Condimento p/Pescados</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>25 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>4 personas</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Pescado al horno con condimento para pescados y limón</div>
+    <div class="rec-excerpt">Una cena liviana y rápida: filetes de pescado al horno con condimento p/pescados, limón y un chorrito de aceite de oliva.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Condimento p/Pescados</span></div>
+      <a href="receta-pescado-horno-condimento-pescados.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-arroz-pollo-condimento-arroz.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Almuerzo</span><span class="rec-tag">Completo</span><span class="rec-tag rec-tag-prod">Condimento p/Arroz</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>40 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>4 personas</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Arroz con pollo y condimento para arroz</div>
+    <div class="rec-excerpt">Un plato completo y sabroso para el mediodía, con el condimento p/arroz como protagonista del sabor.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Condimento p/Arroz</span></div>
+      <a href="receta-arroz-pollo-condimento-arroz.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-sopa-vegetales-reconfortante.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Cena</span><span class="rec-tag">Invierno</span><span class="rec-tag rec-tag-prod">Sopa de Vegetales</span><span class="rec-tag rec-tag-prod">Caldo Sabor Gallina</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>15 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>4 porciones</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Sopa de vegetales reconfortante</div>
+    <div class="rec-excerpt">Una sopa lista en minutos, ideal para las noches frías. La sopa de vegetales se potencia con un toque de caldo sabor gallina.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Sopa de Vegetales</span><span class="rec-prod-chip">Caldo Sabor Gallina</span></div>
+      <a href="receta-sopa-vegetales-reconfortante.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="almuerzos-cenas">
+  <div class="rec-img">
+    <img src="assets/img/recetas/receta-empanadas-carne-especias-surtidas.jpg" alt="" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Cena</span><span class="rec-tag">Clásico</span><span class="rec-tag rec-tag-prod">Especias Surtidas</span><span class="rec-tag rec-tag-prod">Comino Molido</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>1 h</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>18 unidades</span>
+      <span>Intermedio</span>
+    </div>
+    <div class="rec-title">Empanadas de carne con especias surtidas y comino</div>
+    <div class="rec-excerpt">Las empanadas criollas de siempre, con el relleno condimentado con especias surtidas, comino molido y pimentón seleccionado.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Especias Surtidas</span><span class="rec-prod-chip">Comino Molido</span></div>
+      <a href="receta-empanadas-carne-especias-surtidas.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img" style="background:linear-gradient(135deg,#6B4226 0%,#4A2E1A 100%)">
+    <span class="rec-img-ph">IMG_CHOCOLATADA_CENTU_CHOC</span>
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Merienda</span><span class="rec-tag">Clásico</span><span class="rec-tag rec-tag-prod">Centu-CHOC</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>5 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 vasos</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Chocolatada clásica con Centu-CHOC</div>
+    <div class="rec-excerpt">La merienda de toda la vida: leche bien chocolatada con Centu-CHOC, lista en cinco minutos y sin grumos.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Centu-CHOC</span></div>
+      <a href="receta-chocolatada-centu-choc.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img" style="background:linear-gradient(135deg,#8E4735 0%,#C0725A 100%)">
+    <span class="rec-img-ph">IMG_CHOCOTORTA_CENTU_CHOC</span>
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Postre</span><span class="rec-tag">Sin horno</span><span class="rec-tag rec-tag-prod">Centu-CHOC</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>20 min + heladera</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>8 porciones</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Chocotorta con Centu-CHOC y galletitas de chocolate</div>
+    <div class="rec-excerpt">La chocotorta de siempre, armada en capas con galletitas de chocolate remojadas en leche con Centu-CHOC, dulce de leche y queso crema.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Centu-CHOC</span></div>
+      <a href="receta-chocotorta-centu-choc.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img" style="background:linear-gradient(135deg,#A85A3F 0%,#6E3522 100%)">
+    <span class="rec-img-ph">IMG_LICUADO_FROZEN_CENTU_CHOC_VERANO</span>
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Verano</span><span class="rec-tag">Frozen</span><span class="rec-tag rec-tag-prod">Centu-CHOC</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>5 min</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 vasos</span>
+      <span>Muy fácil</span>
+    </div>
+    <div class="rec-title">Licuado frozen de Centu-CHOC para el verano</div>
+    <div class="rec-excerpt">Una versión helada de la chocolatada de siempre, licuada con hielo y Centu-CHOC hasta quedar bien frozen. Ideal para la siesta de un día de calor.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Centu-CHOC</span></div>
+      <a href="receta-licuado-frozen-centu-choc-verano.html" class="rec-ver-mas">Ver receta &#8594;</a>
+    </div>
+  </div>
+</div><div class="rec-card fi" data-cat="desayunos-meriendas">
+  <div class="rec-img" style="background:linear-gradient(135deg,#4A2E1A 0%,#2E1B10 100%)">
+    <span class="rec-img-ph">IMG_TRUFAS_CENTU_CHOC</span>
+    <div class="rec-img-overlay">
+      <div class="rec-tags"><span class="rec-tag">Postre</span><span class="rec-tag">Sin horno</span><span class="rec-tag rec-tag-prod">Centu-CHOC</span></div>
+    </div>
+  </div>
+  <div class="rec-body">
+    <div class="rec-meta">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>20 min + heladera</span>
+      <span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>20 unidades</span>
+      <span>Fácil</span>
+    </div>
+    <div class="rec-title">Trufas de chocolate con Centu-CHOC</div>
+    <div class="rec-excerpt">Trufas cremosas de chocolate para el final de cualquier comida, hechas con Centu-CHOC y dulce de leche, rebozadas en cacao o coco rallado.</div>
+    <div class="rec-footer">
+      <div class="rec-footer-prods"><span class="rec-prod-chip">Centu-CHOC</span></div>
+      <a href="receta-trufas-centu-choc.html" class="rec-ver-mas">Ver receta &#8594;</a>
     </div>
   </div>
 </div></div>
