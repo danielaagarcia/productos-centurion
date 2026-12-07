@@ -82,9 +82,11 @@ a.cl:hover{color:var(--mostaza)}
 @media(max-width:980px){
   body{overflow:auto}
   .bento{height:auto;min-height:100vh;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;
-    grid-template-areas:"hero hero" "logo year" "copy copy" "packs packs" "contact contact" "social social"}
+    grid-template-areas:"hero hero" "logo year" "copy copy" "contact contact" "packs packs" "social social"}
   .t-hero{min-height:340px;padding:28px}
-  .t-packs{flex-direction:column;padding:14px 0;height:300px}
+  .t-packs{flex-direction:column;padding:14px 0;height:170px}
+  .reel-down,.cl-tel{display:none}
+  .subline br{display:none}
   .reel{-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
   .reel-track{flex-direction:row;width:max-content;height:100%;animation-name:reel-left}
   .reel-down .reel-track{animation-name:reel-right}
@@ -123,7 +125,7 @@ a.cl:hover{color:var(--mostaza)}
     <div>
       <div class="label">¡Hablemos!</div>
       <div class="links">
-        <a href="tel:+541144864495" class="cl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <a href="tel:+541144864495" class="cl cl-tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.37 2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.91-.82a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg> 011-4486-4495</a>
         <a href="mailto:info@productoscenturion.com.ar" class="cl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
