@@ -1,0 +1,4270 @@
+{
+ "_info": "Maestro de productos del sitio. Fuente única para productos.html, la home y el catálogo PDF. estado: activo | en-desarrollo | inactivo (solo 'activo' se publica). imagen_estado: real | pendiente. granel: presentación apta para la futura sección 'Centurión a granel'.",
+ "catalogo_pdf": {
+  "_nota": "Ruta del catálogo general en PDF que se ofrece para descargar. Vacío = no se muestra el botón. El catálogo anterior (assets/catalogo/catalogo-centurion-completo.pdf) usa la clasificación vieja de 8 líneas.",
+  "general": "",
+  "granel": ""
+ },
+ "formatos": [
+  {
+   "id": "caja",
+   "nombre": "Cajas"
+  },
+  {
+   "id": "estuche",
+   "nombre": "Estuches"
+  },
+  {
+   "id": "paquete",
+   "nombre": "Paquetes"
+  },
+  {
+   "id": "bolsa",
+   "nombre": "Bolsas"
+  },
+  {
+   "id": "botella",
+   "nombre": "Botellas"
+  }
+ ],
+ "lineas": [
+  {
+   "id": "especias",
+   "nombre": "Especias y condimentos",
+   "color": "#888B59",
+   "concepto": "El sabor de todos los días.",
+   "descripcion": "Una amplia variedad de especias, hierbas aromáticas y condimentos para realzar el sabor de las comidas, con diferentes presentaciones que se adaptan a las necesidades de cada comercio.",
+   "familias": [
+    {
+     "id": "especias-simples",
+     "nombre": "Especias y condimentos simples"
+    },
+    {
+     "id": "hierbas",
+     "nombre": "Hierbas y aromáticos"
+    },
+    {
+     "id": "mezclas",
+     "nombre": "Mezclas y condimentos preparados"
+    },
+    {
+     "id": "salsas-liquidas",
+     "nombre": "Salsas y aderezos líquidos"
+    }
+   ]
+  },
+  {
+   "id": "instantaneos",
+   "nombre": "Instantáneos",
+   "color": "#E47F33",
+   "concepto": "Listo en minutos.",
+   "descripcion": "Soluciones prácticas para preparar comidas de todos los días de manera sencilla y rápida.",
+   "familias": [
+    {
+     "id": "caldos",
+     "nombre": "Caldos"
+    },
+    {
+     "id": "sopas",
+     "nombre": "Sopas"
+    },
+    {
+     "id": "pure-salsas",
+     "nombre": "Puré y salsas"
+    }
+   ]
+  },
+  {
+   "id": "reposteria",
+   "nombre": "Repostería",
+   "color": "#AB8CB9",
+   "concepto": "Ingredientes para crear.",
+   "descripcion": "Ingredientes, aromas y complementos para acompañar la elaboración de preparaciones dulces, desde recetas tradicionales hasta nuevas creaciones.",
+   "familias": [
+    {
+     "id": "aromas",
+     "nombre": "Aromas y saborizantes"
+    },
+    {
+     "id": "cacao",
+     "nombre": "Cacao"
+    },
+    {
+     "id": "decoracion",
+     "nombre": "Decoración y complementos"
+    },
+    {
+     "id": "ingredientes",
+     "nombre": "Ingredientes y bases"
+    }
+   ]
+  },
+  {
+   "id": "postres",
+   "nombre": "Postres",
+   "color": "#795A95",
+   "concepto": "Un momento dulce.",
+   "descripcion": "Preparaciones dulces en polvo para elaborar flanes, gelatinas y postres de manera práctica.",
+   "familias": [
+    {
+     "id": "flanes",
+     "nombre": "Flanes"
+    },
+    {
+     "id": "gelatinas",
+     "nombre": "Gelatinas"
+    },
+    {
+     "id": "postres-polvo",
+     "nombre": "Postres en polvo"
+    }
+   ]
+  }
+ ],
+ "productos": [
+  {
+   "id": "aji-molido",
+   "slug": "aji-molido",
+   "nombre": "Ají molido",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-aji.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-725841",
+   "presentaciones": [
+    {
+     "codigo": "1121",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1120",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1123",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1133",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1134",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1135",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1138",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "ajo-en-polvo",
+   "slug": "ajo-en-polvo",
+   "nombre": "Ajo en polvo",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-727847",
+   "presentaciones": [
+    {
+     "codigo": "1981",
+     "presentacion_original": "10 X 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1980",
+     "presentacion_original": "50 X 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1993",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1994",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1995",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1998",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "ajo-granulado",
+   "slug": "ajo-granulado",
+   "nombre": "Ajo granulado",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-727899",
+   "presentaciones": [
+    {
+     "codigo": "2101",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2100",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2113",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "2114",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2115",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2118",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "cayena-roja-triturada",
+   "slug": "cayena-roja-triturada",
+   "nombre": "Cayena roja triturada",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "1287",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1292",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "comino-molido",
+   "slug": "comino-molido",
+   "nombre": "Comino molido",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-comino.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-730292",
+   "presentaciones": [
+    {
+     "codigo": "1241",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1240",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1243",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1253",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1254",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1255",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1258",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "coriandro",
+   "slug": "coriandro",
+   "nombre": "Coriandro",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-593841",
+   "presentaciones": [
+    {
+     "codigo": "1284",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1289",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "curcuma",
+   "slug": "curcuma",
+   "nombre": "Cúrcuma",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-596499",
+   "presentaciones": [
+    {
+     "codigo": "1281",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1280",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1282",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1283",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1288",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "curry",
+   "slug": "curry",
+   "nombre": "Curry",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729973",
+   "presentaciones": [
+    {
+     "codigo": "1285",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1290",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "nuez-moscada-en-grano",
+   "slug": "nuez-moscada-en-grano",
+   "nombre": "Nuez moscada en grano",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-596640",
+   "presentaciones": [
+    {
+     "codigo": "1401",
+     "presentacion_original": "10 x 2 uds",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 2,
+     "unidad": "unidades",
+     "etiqueta": "Caja de 10 × 2 unidades",
+     "granel": false
+    },
+    {
+     "codigo": "1400",
+     "presentacion_original": "50 x 2 uds",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 2,
+     "unidad": "unidades",
+     "etiqueta": "Caja de 50 × 2 unidades",
+     "granel": false
+    },
+    {
+     "codigo": "1413",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1414",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1415",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1418",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "nuez-moscada-molida",
+   "slug": "nuez-moscada-molida",
+   "nombre": "Nuez moscada molida",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-596640",
+   "presentaciones": [
+    {
+     "codigo": "1421",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1423",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1433",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1434",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1435",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1438",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "paprika",
+   "slug": "paprika",
+   "nombre": "Paprika",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729972",
+   "presentaciones": [
+    {
+     "codigo": "1286",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1291",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimenton-ahumado",
+   "slug": "pimenton-ahumado",
+   "nombre": "Pimentón ahumado",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2024-32805350",
+   "presentaciones": [
+    {
+     "codigo": "1561",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1560",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1573",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1574",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1575",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1578",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimenton-seleccionado",
+   "slug": "pimenton-seleccionado",
+   "nombre": "Pimentón seleccionado",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-pimenton.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-730177",
+   "presentaciones": [
+    {
+     "codigo": "1581",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1580",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1583",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1593",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1594",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1595",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1598",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimienta-blanca-en-grano",
+   "slug": "pimienta-blanca-en-grano",
+   "nombre": "Pimienta blanca en grano",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729453",
+   "presentaciones": [
+    {
+     "codigo": "1621",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1620",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1623",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1633",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1634",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1635",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1638",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimienta-blanca-molida",
+   "slug": "pimienta-blanca-molida",
+   "nombre": "Pimienta blanca molida",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729452",
+   "presentaciones": [
+    {
+     "codigo": "1641",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1640",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1643",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1653",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1654",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1655",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1658",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimienta-negra-en-grano",
+   "slug": "pimienta-negra-en-grano",
+   "nombre": "Pimienta negra en grano",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729451",
+   "presentaciones": [
+    {
+     "codigo": "1661",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1660",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1663",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1673",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1674",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1675",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1678",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pimienta-negra-molida",
+   "slug": "pimienta-negra-molida",
+   "nombre": "Pimienta negra molida",
+   "linea": "especias",
+   "familia": "especias-simples",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729450",
+   "presentaciones": [
+    {
+     "codigo": "1681",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1680",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1683",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1693",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1694",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1695",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1698",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "albahaca",
+   "slug": "albahaca",
+   "nombre": "Albahaca",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-albahaca.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-593840",
+   "presentaciones": [
+    {
+     "codigo": "2121",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2120",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2133",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "2134",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2135",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2138",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "cebolla-deshidratada",
+   "slug": "cebolla-deshidratada",
+   "nombre": "Cebolla deshidratada",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-596641",
+   "presentaciones": [
+    {
+     "codigo": "2201",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2200",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2213",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "2214",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2215",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2219",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "laurel-en-hojas",
+   "slug": "laurel-en-hojas",
+   "nombre": "Laurel en hojas",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-729454",
+   "presentaciones": [
+    {
+     "codigo": "1461",
+     "presentacion_original": "10 x 10 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 10,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 10 g",
+     "granel": false
+    },
+    {
+     "codigo": "1463",
+     "presentacion_original": "50 x 10 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 10,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 10 g",
+     "granel": false
+    },
+    {
+     "codigo": "1473",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1474",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1475",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1478",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "laurel-molido",
+   "slug": "laurel-molido",
+   "nombre": "Laurel molido",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-736103",
+   "presentaciones": [
+    {
+     "codigo": "1481",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1495",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "oregano",
+   "slug": "oregano",
+   "nombre": "Orégano",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-oregano.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-726096",
+   "presentaciones": [
+    {
+     "codigo": "1501",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1500",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1503",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1513",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1514",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1515",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1518",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "perejil-deshidratado",
+   "slug": "perejil-deshidratado",
+   "nombre": "Perejil deshidratado",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-perejil.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-727846",
+   "presentaciones": [
+    {
+     "codigo": "2401",
+     "presentacion_original": "10 x 20 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 20,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 20 g",
+     "granel": false
+    },
+    {
+     "codigo": "2400",
+     "presentacion_original": "50 x 20 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 20,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 20 g",
+     "granel": false
+    },
+    {
+     "codigo": "2414",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2415",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2418",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "romero",
+   "slug": "romero",
+   "nombre": "Romero",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-romero.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-736102",
+   "presentaciones": [
+    {
+     "codigo": "1701",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1714",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1715",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1719",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "tomillo",
+   "slug": "tomillo",
+   "nombre": "Tomillo",
+   "linea": "especias",
+   "familia": "hierbas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-727898",
+   "presentaciones": [
+    {
+     "codigo": "1741",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1754",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1755",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "adobo-para-pizzas",
+   "slug": "adobo-para-pizzas",
+   "nombre": "Adobo para pizzas",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-730158",
+   "presentaciones": [
+    {
+     "codigo": "1101",
+     "presentacion_original": "10 x 20 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 20,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 20 g",
+     "granel": false
+    },
+    {
+     "codigo": "1100",
+     "presentacion_original": "50 x 20 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 20,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 20 g",
+     "granel": false
+    },
+    {
+     "codigo": "1103",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1113",
+     "presentacion_original": "x 200 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Paquete de 200 g",
+     "granel": true
+    },
+    {
+     "codigo": "1114",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1115",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1118",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "chimichurri-deshidratado",
+   "slug": "chimichurri-deshidratado",
+   "nombre": "Chimichurri deshidratado",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2022-21921440",
+   "presentaciones": [
+    {
+     "codigo": "2221",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2220",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2233",
+     "presentacion_original": "x 200 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Paquete de 200 g",
+     "granel": true
+    },
+    {
+     "codigo": "2234",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2235",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2238",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "condimento-para-arroz",
+   "slug": "condimento-para-arroz",
+   "nombre": "Condimento para arroz",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-730157",
+   "presentaciones": [
+    {
+     "codigo": "1261",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1265",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1273",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1274",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1275",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1278",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "condimento-para-aves",
+   "slug": "condimento-para-aves",
+   "nombre": "Condimento para aves",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-38094500",
+   "presentaciones": [
+    {
+     "codigo": "1321",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1320",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1333",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1334",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1335",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "condimento-para-empanadas",
+   "slug": "condimento-para-empanadas",
+   "nombre": "Condimento para empanadas",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-38090672",
+   "presentaciones": [
+    {
+     "codigo": "1341",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1340",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1353",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1354",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1355",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "condimento-para-guiso-y-tuco",
+   "slug": "condimento-para-guiso-y-tuco",
+   "nombre": "Condimento para guiso y tuco",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-38092693",
+   "presentaciones": [
+    {
+     "codigo": "1361",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1360",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1373",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1374",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1375",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "condimento-para-pescados",
+   "slug": "condimento-para-pescados",
+   "nombre": "Condimento para pescados",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-38091282",
+   "presentaciones": [
+    {
+     "codigo": "1381",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1380",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1393",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1394",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1395",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "especias-surtidas",
+   "slug": "especias-surtidas",
+   "nombre": "Especias surtidas",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-especias-surtidas.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-729455",
+   "presentaciones": [
+    {
+     "codigo": "1301",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1300",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1303",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "1313",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1314",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1315",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1318",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pesto-deshidratado",
+   "slug": "pesto-deshidratado",
+   "nombre": "Pesto deshidratado",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-727930",
+   "presentaciones": [
+    {
+     "codigo": "2521",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2534",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2535",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "provenzal-deshidratado",
+   "slug": "provenzal-deshidratado",
+   "nombre": "Provenzal deshidratado",
+   "linea": "especias",
+   "familia": "mezclas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-725839",
+   "presentaciones": [
+    {
+     "codigo": "2261",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2260",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2264",
+     "presentacion_original": "200 x 25 g",
+     "formato": "caja",
+     "unidades": 200,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 200 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "2263",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "2273",
+     "presentacion_original": "x 200 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Paquete de 200 g",
+     "granel": true
+    },
+    {
+     "codigo": "2274",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2275",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2278",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "chimichurri-liquido-picante",
+   "slug": "chimichurri-liquido-picante",
+   "nombre": "Chimichurri líquido picante",
+   "linea": "especias",
+   "familia": "salsas-liquidas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-744935",
+   "presentaciones": [
+    {
+     "codigo": "2250",
+     "presentacion_original": "12 x 250 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 250,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 botellas de 250 cc",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "chimichurri-liquido-suave",
+   "slug": "chimichurri-liquido-suave",
+   "nombre": "Chimichurri líquido suave",
+   "linea": "especias",
+   "familia": "salsas-liquidas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-744931",
+   "presentaciones": [
+    {
+     "codigo": "2240",
+     "presentacion_original": "12 x 250 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 250,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 botellas de 250 cc",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "provenzal-liquido",
+   "slug": "provenzal-liquido",
+   "nombre": "Provenzal líquido",
+   "linea": "especias",
+   "familia": "salsas-liquidas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-760432",
+   "presentaciones": [
+    {
+     "codigo": "2280",
+     "presentacion_original": "12 x 250 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 250,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 × 250 cc",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "caldo-de-carne",
+   "slug": "caldo-de-carne",
+   "nombre": "Caldo de carne",
+   "linea": "instantaneos",
+   "familia": "caldos",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4631",
+     "presentacion_original": "1 12x9,5g",
+     "formato": "estuche",
+     "unidades": 12,
+     "contenido": 9.5,
+     "unidad": "g",
+     "etiqueta": "Estuche de 12 × 9,5 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "caldo-de-gallina",
+   "slug": "caldo-de-gallina",
+   "nombre": "Caldo de gallina",
+   "linea": "instantaneos",
+   "familia": "caldos",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4621",
+     "presentacion_original": "1 12x9,5g",
+     "formato": "estuche",
+     "unidades": 12,
+     "contenido": 9.5,
+     "unidad": "g",
+     "etiqueta": "Estuche de 12 × 9,5 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "caldo-de-verduras",
+   "slug": "caldo-de-verduras",
+   "nombre": "Caldo de verduras",
+   "linea": "instantaneos",
+   "familia": "caldos",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4641",
+     "presentacion_original": "1 12x9,5g",
+     "formato": "estuche",
+     "unidades": 12,
+     "contenido": 9.5,
+     "unidad": "g",
+     "etiqueta": "Estuche de 12 × 9,5 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "sopa-de-arvejas",
+   "slug": "sopa-de-arvejas",
+   "nombre": "Sopa de arvejas",
+   "linea": "instantaneos",
+   "familia": "sopas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2025-09292421",
+   "presentaciones": [
+    {
+     "codigo": "4681",
+     "presentacion_original": "1 5x13g",
+     "formato": "estuche",
+     "unidades": 5,
+     "contenido": 13,
+     "unidad": "g",
+     "etiqueta": "Estuche de 5 × 13 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "sopa-de-choclo",
+   "slug": "sopa-de-choclo",
+   "nombre": "Sopa de choclo",
+   "linea": "instantaneos",
+   "familia": "sopas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2025-09329551",
+   "presentaciones": [
+    {
+     "codigo": "4661",
+     "presentacion_original": "1 5x13g",
+     "formato": "estuche",
+     "unidades": 5,
+     "contenido": 13,
+     "unidad": "g",
+     "etiqueta": "Estuche de 5 × 13 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "sopa-de-esparragos",
+   "slug": "sopa-de-esparragos",
+   "nombre": "Sopa de espárragos",
+   "linea": "instantaneos",
+   "familia": "sopas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2025-09289805",
+   "presentaciones": [
+    {
+     "codigo": "4691",
+     "presentacion_original": "1 5x13g",
+     "formato": "estuche",
+     "unidades": 5,
+     "contenido": 13,
+     "unidad": "g",
+     "etiqueta": "Estuche de 5 × 13 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "sopa-de-vegetales",
+   "slug": "sopa-de-vegetales",
+   "nombre": "Sopa de vegetales",
+   "linea": "instantaneos",
+   "familia": "sopas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2025-09393504",
+   "presentaciones": [
+    {
+     "codigo": "4671",
+     "presentacion_original": "1 5x13g",
+     "formato": "estuche",
+     "unidades": 5,
+     "contenido": 13,
+     "unidad": "g",
+     "etiqueta": "Estuche de 5 × 13 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "pure-de-papas-instantaneo",
+   "slug": "pure-de-papas-instantaneo",
+   "nombre": "Puré de papas instantáneo",
+   "linea": "instantaneos",
+   "familia": "pure-salsas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-pure.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-586037",
+   "presentaciones": [
+    {
+     "codigo": "4601",
+     "presentacion_original": "10 x 100 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 100,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 100 g",
+     "granel": false
+    },
+    {
+     "codigo": "4600",
+     "presentacion_original": "50 x 100 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 100,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 100 g",
+     "granel": false
+    },
+    {
+     "codigo": "4615",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "salsa-blanca",
+   "slug": "salsa-blanca",
+   "nombre": "Salsa blanca",
+   "linea": "instantaneos",
+   "familia": "pure-salsas",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-salsa-blanca.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-48823646",
+   "presentaciones": [
+    {
+     "codigo": "2541",
+     "presentacion_original": "10 x 40 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 40,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 40 g",
+     "granel": false
+    },
+    {
+     "codigo": "2543",
+     "presentacion_original": "50 x 40 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 40,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 40 g",
+     "granel": false
+    },
+    {
+     "codigo": "2554",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2555",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2558",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "anis-en-grano",
+   "slug": "anis-en-grano",
+   "nombre": "Anís en grano",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583908",
+   "presentaciones": [
+    {
+     "codigo": "1141",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1140",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1143",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1144",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1145",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1148",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "canela-en-rama",
+   "slug": "canela-en-rama",
+   "nombre": "Canela en rama",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-593839",
+   "presentaciones": [
+    {
+     "codigo": "1201",
+     "presentacion_original": "10 x 10 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 10,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 10 g",
+     "granel": false
+    },
+    {
+     "codigo": "1205",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "canela-molida",
+   "slug": "canela-molida",
+   "nombre": "Canela molida",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-593839",
+   "presentaciones": [
+    {
+     "codigo": "1211",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1210",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 × 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "1213",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "1214",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "1215",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1218",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "clavo-de-olor-en-grano",
+   "slug": "clavo-de-olor-en-grano",
+   "nombre": "Clavo de olor en grano",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583910",
+   "presentaciones": [
+    {
+     "codigo": "1221",
+     "presentacion_original": "10 x 10 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 10,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 10 g",
+     "granel": false
+    },
+    {
+     "codigo": "1225",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1228",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "clavo-de-olor-molido",
+   "slug": "clavo-de-olor-molido",
+   "nombre": "Clavo de olor molido",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583910",
+   "presentaciones": [
+    {
+     "codigo": "1231",
+     "presentacion_original": "10 x 10 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 10,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 10 g",
+     "granel": false
+    },
+    {
+     "codigo": "1235",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "1239",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "extracto-de-vainilla",
+   "slug": "extracto-de-vainilla",
+   "nombre": "Extracto de vainilla",
+   "linea": "reposteria",
+   "familia": "aromas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-48722180",
+   "presentaciones": [
+    {
+     "codigo": "4306",
+     "presentacion_original": "12 x 28 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 28,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 × 28 cc",
+     "granel": false
+    },
+    {
+     "codigo": "4305",
+     "presentacion_original": "24 x 28 cc",
+     "formato": "caja",
+     "unidades": 24,
+     "contenido": 28,
+     "unidad": "cc",
+     "etiqueta": "Caja de 24 × 28 cc",
+     "granel": false
+    },
+    {
+     "codigo": "4303",
+     "presentacion_original": "12 x 100 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 100,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 × 100 cc",
+     "granel": false
+    },
+    {
+     "codigo": "4302",
+     "presentacion_original": "24 x 100 cc",
+     "formato": "caja",
+     "unidades": 24,
+     "contenido": 100,
+     "unidad": "cc",
+     "etiqueta": "Caja de 24 × 100 cc",
+     "granel": false
+    },
+    {
+     "codigo": "4300",
+     "presentacion_original": "12 x 250 cc",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 250,
+     "unidad": "cc",
+     "etiqueta": "Caja de 12 × 250 cc",
+     "granel": false
+    },
+    {
+     "codigo": "4315",
+     "presentacion_original": "x 1 Litr",
+     "formato": "botella",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "L",
+     "etiqueta": "Botella de 1 L",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "alimento-de-cacao",
+   "slug": "alimento-de-cacao",
+   "nombre": "Alimento de cacao",
+   "linea": "reposteria",
+   "familia": "cacao",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-727054",
+   "presentaciones": [
+    {
+     "codigo": "5115",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5118",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "caramelo-liquido",
+   "slug": "caramelo-liquido",
+   "nombre": "Caramelo líquido",
+   "linea": "reposteria",
+   "familia": "decoracion",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "3221",
+     "presentacion_original": "12 x 150 g",
+     "formato": "caja",
+     "unidades": 12,
+     "contenido": 150,
+     "unidad": "g",
+     "etiqueta": "Caja de 12 botellas de 150 g",
+     "granel": false
+    },
+    {
+     "codigo": "3224",
+     "presentacion_original": "x 1250 g",
+     "formato": "botella",
+     "unidades": 1,
+     "contenido": 1250,
+     "unidad": "g",
+     "etiqueta": "Botella de 1250 g",
+     "granel": false
+    }
+   ]
+  },
+  {
+   "id": "coco-rallado",
+   "slug": "coco-rallado",
+   "nombre": "Coco rallado",
+   "linea": "reposteria",
+   "familia": "decoracion",
+   "descripcion": "",
+   "imagen": "assets/img/productos/sobre-coco.png",
+   "imagen_estado": "real",
+   "estado": "activo",
+   "rnpa": "02-583607",
+   "presentaciones": [
+    {
+     "codigo": "4201",
+     "presentacion_original": "10 x 25 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "4200",
+     "presentacion_original": "50 x 25 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 25,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
+     "granel": false
+    },
+    {
+     "codigo": "4213",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4214",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4215",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4218",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "grageas-para-reposteria",
+   "slug": "grageas-para-reposteria",
+   "nombre": "Grageas para repostería",
+   "linea": "reposteria",
+   "familia": "decoracion",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4401",
+     "presentacion_original": "10 x 50 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4403",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4413",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4414",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4415",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "granas-para-reposteria",
+   "slug": "granas-para-reposteria",
+   "nombre": "Granas para repostería",
+   "linea": "reposteria",
+   "familia": "decoracion",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4421",
+     "presentacion_original": "10 x 50 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4423",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4433",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4434",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4435",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "pasas-de-uva-sultanina",
+   "slug": "pasas-de-uva-sultanina",
+   "nombre": "Pasas de uva sultanina",
+   "linea": "reposteria",
+   "familia": "decoracion",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583605",
+   "presentaciones": [
+    {
+     "codigo": "4501",
+     "presentacion_original": "10 x 50 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4500",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4513",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4514",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4515",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4519",
+     "presentacion_original": "10 Kg",
+     "formato": "caja",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Caja de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "azucar-impalpable",
+   "slug": "azucar-impalpable",
+   "nombre": "Azúcar impalpable",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583604",
+   "presentaciones": [
+    {
+     "codigo": "3101",
+     "presentacion_original": "10 x 200 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 200 g",
+     "granel": false
+    },
+    {
+     "codigo": "3102",
+     "presentacion_original": "10 x 500 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 500 g",
+     "granel": false
+    },
+    {
+     "codigo": "3115",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "3118",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "azucar-negra",
+   "slug": "azucar-negra",
+   "nombre": "Azúcar negra",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "3121",
+     "presentacion_original": "10 x 200 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 200 g",
+     "granel": false
+    },
+    {
+     "codigo": "3125",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "3128",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "bicarbonato-de-sodio",
+   "slug": "bicarbonato-de-sodio",
+   "nombre": "Bicarbonato de sodio",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "Exp: 2023-48823783",
+   "presentaciones": [
+    {
+     "codigo": "4102",
+     "presentacion_original": "10 x 50 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4103",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4113",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4114",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4115",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4119",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "fecula-de-maiz",
+   "slug": "fecula-de-maiz",
+   "nombre": "Fécula de maíz",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "EXP: 2025-20855207",
+   "presentaciones": [
+    {
+     "codigo": "2573",
+     "presentacion_original": "10 x 200 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 200 g",
+     "granel": false
+    },
+    {
+     "codigo": "2574",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2575",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2578",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "fecula-de-mandioca",
+   "slug": "fecula-de-mandioca",
+   "nombre": "Fécula de mandioca",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "2593",
+     "presentacion_original": "10 x 200 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 200 g",
+     "granel": false
+    },
+    {
+     "codigo": "2594",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2595",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2598",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "harina-de-arroz",
+   "slug": "harina-de-arroz",
+   "nombre": "Harina de arroz",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "2583",
+     "presentacion_original": "10 x 200 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 200,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 × 200 g",
+     "granel": false
+    },
+    {
+     "codigo": "2584",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "2585",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "2588",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "polvo-para-hornear",
+   "slug": "polvo-para-hornear",
+   "nombre": "Polvo para hornear",
+   "linea": "reposteria",
+   "familia": "ingredientes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "02-583606",
+   "presentaciones": [
+    {
+     "codigo": "4121",
+     "presentacion_original": "10 x 50 g",
+     "formato": "caja",
+     "unidades": 10,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 10 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4123",
+     "presentacion_original": "50 x 50 g",
+     "formato": "caja",
+     "unidades": 50,
+     "contenido": 50,
+     "unidad": "g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
+     "granel": false
+    },
+    {
+     "codigo": "4133",
+     "presentacion_original": "x 250 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 250,
+     "unidad": "g",
+     "etiqueta": "Paquete de 250 g",
+     "granel": true
+    },
+    {
+     "codigo": "4134",
+     "presentacion_original": "x 500 g",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 500,
+     "unidad": "g",
+     "etiqueta": "Paquete de 500 g",
+     "granel": true
+    },
+    {
+     "codigo": "4135",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4138",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "flan-de-chocolate",
+   "slug": "flan-de-chocolate",
+   "nombre": "Flan de chocolate",
+   "linea": "postres",
+   "familia": "flanes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4935",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4938",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "flan-de-vainilla",
+   "slug": "flan-de-vainilla",
+   "nombre": "Flan de vainilla",
+   "linea": "postres",
+   "familia": "flanes",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4915",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4918",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-de-anana",
+   "slug": "gelatina-de-anana",
+   "nombre": "Gelatina de ananá",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5075",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5078",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-de-cereza",
+   "slug": "gelatina-de-cereza",
+   "nombre": "Gelatina de cereza",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5095",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5098",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-de-durazno",
+   "slug": "gelatina-de-durazno",
+   "nombre": "Gelatina de durazno",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5035",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5038",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-de-frutilla",
+   "slug": "gelatina-de-frutilla",
+   "nombre": "Gelatina de frutilla",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5015",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5018",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-de-naranja",
+   "slug": "gelatina-de-naranja",
+   "nombre": "Gelatina de naranja",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5055",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "5058",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "gelatina-sin-sabor",
+   "slug": "gelatina-sin-sabor",
+   "nombre": "Gelatina sin sabor",
+   "linea": "postres",
+   "familia": "gelatinas",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "5099",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "postre-de-chocolate",
+   "slug": "postre-de-chocolate",
+   "nombre": "Postre de chocolate",
+   "linea": "postres",
+   "familia": "postres-polvo",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4975",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4978",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  },
+  {
+   "id": "postre-de-vainilla",
+   "slug": "postre-de-vainilla",
+   "nombre": "Postre de vainilla",
+   "linea": "postres",
+   "familia": "postres-polvo",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_estado": "pendiente",
+   "estado": "activo",
+   "rnpa": "NO ENCONTRADO",
+   "presentaciones": [
+    {
+     "codigo": "4955",
+     "presentacion_original": "x 1 Kilo",
+     "formato": "paquete",
+     "unidades": 1,
+     "contenido": 1,
+     "unidad": "kg",
+     "etiqueta": "Paquete de 1 kg",
+     "granel": true
+    },
+    {
+     "codigo": "4958",
+     "presentacion_original": "10 Kg",
+     "formato": "bolsa",
+     "unidades": 1,
+     "contenido": 10,
+     "unidad": "kg",
+     "etiqueta": "Bolsa de 10 kg",
+     "granel": true
+    }
+   ]
+  }
+ ]
+}

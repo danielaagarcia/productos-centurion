@@ -3,8 +3,9 @@
 """
 Generador del catálogo comercial Centurión (resumido + completo).
 
-Fuente de datos: productos.html (líneas, productos, imágenes, presentaciones,
-colores por línea) — así el catálogo queda siempre alineado con la web.
+Fuente de datos: assets/data/productos.json (maestro de productos del sitio:
+líneas, productos, imágenes, presentaciones y colores por línea) — así el
+catálogo queda siempre alineado con la web.
 
 Uso:
     python3 catalogo/build_catalogo.py
@@ -13,7 +14,6 @@ Genera:
     assets/catalogo/catalogo-centurion-completo.pdf
 """
 import os, re, json, subprocess, html as htmlmod
-from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "assets", "catalogo")
@@ -24,39 +24,34 @@ os.makedirs(BUILD_DIR, exist_ok=True)
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 # ---------------------------------------------------------------------------
-# 1. Extraer datos reales de productos.html
+# 1. Datos: maestro centralizado assets/data/productos.json
+#    (misma fuente que productos.html y la home; solo productos "activo")
 # ---------------------------------------------------------------------------
-soup = BeautifulSoup(open(os.path.join(ROOT, "productos.html"), encoding="utf-8").read(), "html.parser")
+_MAESTRO = json.load(open(os.path.join(ROOT, "assets", "data", "productos.json"), encoding="utf-8"))
+
+
+def _pres_corta(x):
+    c = str(x["contenido"]).replace(".", ",")
+    u = "u." if x["unidad"] == "unidades" else x["unidad"]
+    return f"{x['unidades']} × {c} {u}" if x["unidades"] > 1 else f"{c} {u}"
+
 
 LINEAS = []
-for sec in soup.select(".linea-section"):
-    header = sec.select_one(".linea-section-header")
-    color = header.select_one(".linea-color-bar")["style"].split("background:")[1].strip()
-    nombre = sec.select_one("h2").get_text(strip=True)
-    desc = sec.select_one(".linea-desc").get_text(strip=True)
+for _l in _MAESTRO["lineas"]:
     productos = []
-    for card in sec.select(".prod-card"):
-        img = card.select_one(".prod-card-img img")
+    for _p in _MAESTRO["productos"]:
+        if _p["linea"] != _l["id"] or _p["estado"] != "activo":
+            continue
         productos.append({
-            "nombre": card.select_one(".prod-card-name").get_text(strip=True),
-            "img": img["src"] if img else None,
-            "alt": img.get("alt", "") if img else "",
-            "pres": [p.get_text(strip=True) for p in card.select(".pres-pill")],
+            "nombre": _p["nombre"],
+            "img": _p["imagen"],  # None = foto pendiente (no se usa la foto de otro producto)
+            "alt": _p["nombre"] + " Centurión",
+            "pres": [_pres_corta(x) for x in _p["presentaciones"]],
         })
-    LINEAS.append({"id": sec["id"], "nombre": nombre, "color": color, "desc": desc, "productos": productos})
+    LINEAS.append({"id": _l["id"], "nombre": _l["nombre"], "color": _l["color"],
+                   "desc": _l["descripcion"], "productos": productos})
 
 TOTAL_PRODUCTOS = sum(len(l["productos"]) for l in LINEAS)
-
-# NOTA: en productos.html, los 4 productos de la línea Salsas usan fotos de
-# OTROS productos mal asignadas (frasco-chimichurri.png y frasco-provenzal.png
-# son en realidad fotos de sobres de Ají Molido / Albahaca; Salsa Blanca usa
-# la foto del Coco Rallado) -- bug preexistente del sitio, no de este script.
-# En vez de mostrar una foto incorrecta en un catálogo comercial, se deja el
-# espacio como "foto pendiente" para esos productos hasta tener la imagen real.
-for _l in LINEAS:
-    if _l["id"] == "prod-salsas":
-        for _p in _l["productos"]:
-            _p["img"] = None
 
 # Exhibidores (de la carpeta assets/img/exhibidores, con nombre comercial y 1 descripcion breve)
 EXHIBIDORES = [

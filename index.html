@@ -191,28 +191,34 @@ footer{background:#111009;padding:52px 0 24px}
 .emp-pillar strong{display:block;font-size:12px;font-weight:600;color:var(--dark);margin-bottom:1px}
 .emp-pillar span{font-size:11px;color:var(--muted)}
 /* LINEAS */
-.lineas-sec{padding:80px 0;background:#fff}
+@font-face{font-family:'Fertigo Pro';src:url('assets/fonts/FertigoPro-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+.lineas-sec{padding:84px 0;background:#fff}
 .lineas-sec h2{font-family:'Roboto Slab',serif;font-size:clamp(24px,3.5vw,36px);margin-bottom:10px;color:var(--dark)}
-.lineas-sec .sec-sub{font-size:14px;color:var(--muted);max-width:540px;line-height:1.7;margin-bottom:36px}
-.cat-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--border);overflow-x:auto;-webkit-overflow-scrolling:touch}
-.cat-tab{font-family:'Open Sans Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:7px 12px;border-radius:4px;cursor:pointer;border:1.5px solid var(--border);color:var(--muted);background:transparent;transition:all .2s;white-space:nowrap;flex-shrink:0}
-.cat-tab.active,.cat-tab:hover{background:var(--tierra);color:#fff;border-color:var(--tierra)}
-.lineas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.linea-card{border:1px solid var(--border);border-radius:7px;overflow:hidden;background:var(--crema);transition:all .22s;display:flex;flex-direction:column}
-.linea-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(142,71,53,.1);border-color:var(--tierra)}
-.linea-card-img{height:200px;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--crema2);overflow:hidden}
-.linea-card-img img{max-height:176px;max-width:140px;object-fit:contain;filter:drop-shadow(0 6px 16px rgba(0,0,0,.14));transition:transform .28s}
-.linea-card:hover .linea-card-img img{transform:scale(1.07) translateY(-3px)}
-.linea-card-bar{height:3px}
-.linea-card-body{padding:18px;flex:1;display:flex;flex-direction:column}
-.linea-card-tag{font-family:'Open Sans Condensed',sans-serif;font-size:9px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:5px}
-.linea-card-name{font-family:'Roboto Slab',serif;font-size:16px;font-weight:700;color:var(--dark);margin-bottom:7px}
-.linea-card-desc{font-size:12px;color:var(--muted);line-height:1.65;flex:1;margin-bottom:12px}
-.pres-chips{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:12px}
-.pres-chip{font-family:'Roboto Condensed',sans-serif;font-size:9px;padding:2px 6px;border-radius:3px;background:var(--crema2);color:var(--muted);border:1px solid var(--border)}
-.linea-card-link{font-family:'Open Sans Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--tierra);text-decoration:none;display:inline-flex;align-items:center;gap:5px;transition:gap .2s}
-.linea-card-link:hover{gap:9px}
+.lineas-sec .sec-sub{font-size:14px;color:var(--muted);max-width:560px;line-height:1.7;margin-bottom:36px}
+.lin-ed{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:repeat(3,minmax(178px,auto));gap:14px}
+.lin-ed-item{--lc:var(--tierra);position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:178px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;background:var(--dark2);isolation:isolate}
+.lin-ed-item.big{grid-row:span 3;min-height:560px}
+.lin-ed-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.lin-ed-item::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(30,24,16,.9) 0%,rgba(30,24,16,.62) 46%,rgba(30,24,16,.06) 100%)}
+.lin-ed-item.big::before{background:linear-gradient(0deg,rgba(30,24,16,.92) 0%,rgba(30,24,16,.55) 40%,rgba(30,24,16,0) 72%)}
+.lin-ed-item::after{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--lc)}
+.lin-ed-item:hover img{transform:scale(1.04)}
+.lin-ed-body{padding:22px 26px 22px 30px;max-width:56%}
+.lin-ed-item.big .lin-ed-body{max-width:none;padding:30px 34px}
+.lin-ed-num{font-family:'Open Sans Condensed',sans-serif;font-weight:700;font-size:11px;letter-spacing:2.5px;color:var(--lc);filter:brightness(1.25)}
+.lin-ed-name{font-family:'Fertigo Pro','Roboto Slab',serif;font-weight:400;font-size:clamp(24px,2.6vw,30px);line-height:1.05;margin:4px 0 4px}
+.lin-ed-item.big .lin-ed-name{font-size:clamp(32px,4vw,46px)}
+.lin-ed-concepto{font-family:'Roboto Slab',serif;font-style:italic;font-size:14px;color:rgba(255,255,255,.82)}
+.lin-ed-desc{font-size:13px;color:rgba(255,255,255,.7);line-height:1.65;margin-top:8px;max-width:460px}
+.lin-ed-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-family:'Open Sans Condensed',sans-serif;font-weight:700;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#fff;border-bottom:2px solid var(--lc);padding-bottom:2px;transition:gap .2s}
+.lin-ed-item:hover .lin-ed-link{gap:10px}
+.lin-ed-item.solo{background:var(--lc)}
+.lin-ed-item.solo::before{background:radial-gradient(circle at 88% 30%,rgba(255,255,255,.16) 0 70px,transparent 71px),radial-gradient(circle at 96% 92%,rgba(255,255,255,.10) 0 110px,transparent 111px)}
+.lin-ed-item.solo::after{background:rgba(30,24,16,.35)}
+.lin-ed-item.solo .lin-ed-num{color:#fff;filter:none;opacity:.75}
 .lineas-footer{text-align:center;margin-top:40px;display:flex;flex-direction:column;align-items:center;gap:10px}
+@media(max-width:900px){.lin-ed{grid-template-columns:1fr;grid-template-rows:none}.lin-ed-body{max-width:70%}.lin-ed-item.big{grid-row:auto;min-height:420px}}
+@media(max-width:600px){.lin-ed-item,.lin-ed-item.big{min-height:0;justify-content:flex-start}.lin-ed-item img{position:static;height:190px;z-index:auto}.lin-ed-item.big img{height:240px;object-position:50% 62%}.lin-ed-item::before,.lin-ed-item.big::before{display:none}.lin-ed-body,.lin-ed-item.big .lin-ed-body{padding:18px 20px 20px 24px;max-width:none}.lin-ed-item.solo .lin-ed-body{padding-top:26px}.lin-ed-item.solo::before{display:block}}
 /* A QUIENES — 4+4 fixed */
 .clientes-sec{padding:80px 0;background:var(--dark2);position:relative;overflow:hidden}
 .clientes-sec::before{content:'';position:absolute;top:-160px;right:-160px;width:500px;height:500px;background:radial-gradient(circle,rgba(192,174,108,.07),transparent 65%);pointer-events:none}
@@ -365,8 +371,8 @@ footer{background:#111009;padding:52px 0 24px}
         </div>
         <div class="hero-stats">
           <div class="hero-stat"><strong>+60</strong><span>Años en el mercado</span></div>
-          <div class="hero-stat"><strong>+100</strong><span>Productos</span></div>
-          <div class="hero-stat"><strong>9</strong><span>Líneas</span></div>
+          <div class="hero-stat"><strong>76</strong><span>Productos</span></div>
+          <div class="hero-stat"><strong>4</strong><span>Líneas</span></div>
           <div class="hero-stat"><strong>Todo</strong><span>el país</span></div>
         </div>
       </div>
@@ -383,11 +389,11 @@ footer{background:#111009;padding:52px 0 24px}
       <div class="hero-bg" style="background-image:url('assets/img/hero/hero-reposteria.jpg')"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content">
-        <div class="hero-eyebrow">Línea Repostería y Cocina</div>
+        <div class="hero-eyebrow">Línea Repostería</div>
         <h1>Para que cada receta<strong>salga perfecta</strong></h1>
         <p class="hero-sub">Coco rallado, azúcar impalpable, extracto de vainilla, grageas y más. Todo lo que tu pastelería o panadería necesita en presentaciones comerciales.</p>
         <div class="hero-btns">
-          <a href="productos.html#prod-reposteria" class="btn btn-mostaza btn-lg">Ver línea repostería</a>
+          <a href="productos.html#reposteria" class="btn btn-mostaza btn-lg">Ver línea repostería</a>
           <a href="contacto.html" class="btn btn-outline-w btn-lg">Solicitar catálogo</a>
         </div>
       </div>
@@ -402,11 +408,11 @@ footer{background:#111009;padding:52px 0 24px}
       <div class="hero-bg" style="background-image:url('assets/img/hero/hero-instantaneos.jpg')"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content">
-        <div class="hero-eyebrow">Línea Alimentos Instantáneos</div>
+        <div class="hero-eyebrow">Línea Instantáneos</div>
         <h1>Del comedor<strong>a la góndola</strong></h1>
         <p class="hero-sub">Sopas deshidratadas, puré de papas instantáneo y caldo sabor gallina. Preparación rápida, sabor consistente para comedores y cocinas de producción.</p>
         <div class="hero-btns">
-          <a href="productos.html#prod-instantaneos" class="btn btn-naranja btn-lg">Ver instantáneos</a>
+          <a href="productos.html#instantaneos" class="btn btn-naranja btn-lg">Ver instantáneos</a>
           <a href="distribuidores.html" class="btn btn-outline-w btn-lg">Soy distribuidor</a>
         </div>
       </div>
@@ -430,7 +436,7 @@ footer{background:#111009;padding:52px 0 24px}
 <!-- DESCRIPTORES -->
 <div class="desc-band">
   <div class="desc-scroll">
-    <div class="desc-item">Empresa familiar</div><div class="desc-item">Desde 1959</div><div class="desc-item">Más de 100 productos</div><div class="desc-item">Stock permanente</div><div class="desc-item">Distribución en todo el país</div><div class="desc-item">Productos registrados</div><div class="desc-item">Atención directa</div><div class="desc-item">Gran Buenos Aires</div><div class="desc-item">Industria Argentina</div><div class="desc-item">Empresa familiar</div><div class="desc-item">Desde 1959</div><div class="desc-item">Más de 100 productos</div><div class="desc-item">Stock permanente</div><div class="desc-item">Distribución en todo el país</div><div class="desc-item">Productos registrados</div><div class="desc-item">Atención directa</div><div class="desc-item">Gran Buenos Aires</div><div class="desc-item">Industria Argentina</div>
+    <div class="desc-item">Empresa familiar</div><div class="desc-item">Desde 1959</div><div class="desc-item">76 productos en 4 líneas</div><div class="desc-item">Stock permanente</div><div class="desc-item">Distribución en todo el país</div><div class="desc-item">Productos registrados</div><div class="desc-item">Atención directa</div><div class="desc-item">Gran Buenos Aires</div><div class="desc-item">Industria Argentina</div><div class="desc-item">Empresa familiar</div><div class="desc-item">Desde 1959</div><div class="desc-item">76 productos en 4 líneas</div><div class="desc-item">Stock permanente</div><div class="desc-item">Distribución en todo el país</div><div class="desc-item">Productos registrados</div><div class="desc-item">Atención directa</div><div class="desc-item">Gran Buenos Aires</div><div class="desc-item">Industria Argentina</div>
   </div>
 </div>
 
@@ -452,7 +458,7 @@ footer{background:#111009;padding:52px 0 24px}
     <div class="emp-pillars">
       <div class="emp-pillar"><strong>Planta propia</strong><span>Gran Buenos Aires</span></div>
       <div class="emp-pillar"><strong>Productos registrados</strong><span>Normativa vigente</span></div>
-      <div class="emp-pillar"><strong>+100 productos</strong><span>8 líneas completas</span></div>
+      <div class="emp-pillar"><strong>76 productos</strong><span>4 líneas comerciales</span></div>
       <div class="emp-pillar"><strong>Cobertura nacional</strong><span>GBA e interior</span></div>
     </div>
     <a href="nosotros.html" class="btn btn-outline">Conocé nuestra historia &#8594;</a>
@@ -463,107 +469,56 @@ footer{background:#111009;padding:52px 0 24px}
 <section class="lineas-sec" id="productos">
   <div class="container">
     <div class="fi">
-      <div class="eyebrow" style="color:var(--tierra);margin-bottom:10px">Catálogo</div>
+      <div class="eyebrow" style="color:var(--tierra);margin-bottom:10px">Productos</div>
       <h2>Nuestras líneas de productos</h2>
-      <p class="sec-sub">Más de 100 productos en 8 líneas. Consultá precio mayorista por WhatsApp o solicitá el catálogo.</p>
+      <p class="sec-sub"><span data-cuenta="total">76</span> productos en cuatro líneas comerciales, con presentaciones para cada tipo de comercio. Consultá precio mayorista por WhatsApp o solicitá el catálogo.</p>
     </div>
-    <div class="cat-tabs">
-      <button class="cat-tab active" onclick="filterCat('all',this)">Todas</button>
-      <button class="cat-tab" onclick="filterCat('especias',this)">Especias</button>
-      <button class="cat-tab" onclick="filterCat('hierbas',this)">Hierbas</button>
-      <button class="cat-tab" onclick="filterCat('condimentos',this)">Condimentos</button>
-      <button class="cat-tab" onclick="filterCat('deshidratados',this)">Deshidratados</button>
-      <button class="cat-tab" onclick="filterCat('salsas',this)">Salsas</button>
-      <button class="cat-tab" onclick="filterCat('reposteria',this)">Repostería</button>
-      <button class="cat-tab" onclick="filterCat('instantaneos',this)">Instantáneos</button>
-      <button class="cat-tab" onclick="filterCat('postres',this)">Postres</button>
+    <div class="lin-ed">
+      <a class="lin-ed-item big fi" href="productos.html#especias" style="--lc:#888B59">
+        <img src="assets/img/lineas/linea-especias.jpg" alt="Especias y condimentos Centurión: pimentón, orégano y ají molido junto a especias en cuencos" loading="lazy">
+        <div class="lin-ed-body">
+          <div class="lin-ed-num">01 · <span data-cuenta="especias">38</span> productos</div>
+          <div class="lin-ed-name">Especias y condimentos</div>
+          <div class="lin-ed-concepto">El sabor de todos los días.</div>
+          <p class="lin-ed-desc">Una amplia variedad de especias, hierbas aromáticas y condimentos para realzar el sabor de las comidas, con diferentes presentaciones que se adaptan a las necesidades de cada comercio.</p>
+          <span class="lin-ed-link">Ver la línea &#8594;</span>
+        </div>
+      </a>
+      <a class="lin-ed-item fi" href="productos.html#instantaneos" style="--lc:#E47F33">
+        <img src="assets/img/lineas/linea-instantaneos.jpg" alt="Instantáneos Centurión: puré de papas y salsa blanca junto a una sopa y un puré servidos" loading="lazy" style="object-position:50% 75%">
+        <div class="lin-ed-body">
+          <div class="lin-ed-num">02 · <span data-cuenta="instantaneos">9</span> productos</div>
+          <div class="lin-ed-name">Instantáneos</div>
+          <div class="lin-ed-concepto">Listo en minutos.</div>
+          <p class="lin-ed-desc">Soluciones prácticas para preparar comidas de todos los días de manera sencilla y rápida.</p>
+          <span class="lin-ed-link">Ver la línea &#8594;</span>
+        </div>
+      </a>
+      <a class="lin-ed-item fi" href="productos.html#reposteria" style="--lc:#AB8CB9">
+        <img src="assets/img/lineas/linea-reposteria.jpg" alt="Repostería Centurión: coco rallado junto a ingredientes para preparaciones dulces" loading="lazy" style="object-position:50% 75%">
+        <div class="lin-ed-body">
+          <div class="lin-ed-num">03 · <span data-cuenta="reposteria">19</span> productos</div>
+          <div class="lin-ed-name">Repostería</div>
+          <div class="lin-ed-concepto">Ingredientes para crear.</div>
+          <p class="lin-ed-desc">Ingredientes, aromas y complementos para acompañar la elaboración de preparaciones dulces, desde recetas tradicionales hasta nuevas creaciones.</p>
+          <span class="lin-ed-link">Ver la línea &#8594;</span>
+        </div>
+      </a>
+      <a class="lin-ed-item solo fi" href="productos.html#postres" style="--lc:#795A95">
+        <div class="lin-ed-body">
+          <div class="lin-ed-num">04 · <span data-cuenta="postres">10</span> productos</div>
+          <div class="lin-ed-name">Postres</div>
+          <div class="lin-ed-concepto">Un momento dulce.</div>
+          <p class="lin-ed-desc">Preparaciones dulces en polvo para elaborar flanes, gelatinas y postres de manera práctica.</p>
+          <span class="lin-ed-link">Ver la línea &#8594;</span>
+        </div>
+      </a>
     </div>
-    <div class="lineas-grid" id="lineasGrid"><div class="linea-card fi" data-cat="especias" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/sobre-aji.png" alt="Especias Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#CC1B1B"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#CC1B1B">Especias</div>
-    <div class="linea-card-name">Especias</div>
-    <div class="linea-card-desc">Aji molido, pimentones, pimientas, canela, comino y más.</div>
-    <div class="pres-chips"><span class='pres-chip'>25g x50</span><span class='pres-chip'>500g</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-especias" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="hierbas" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/sobre-albahaca.png" alt="Hierbas aromáticas Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#3A6B2A"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#3A6B2A">Hierbas aromáticas</div>
-    <div class="linea-card-name">Hierbas aromáticas</div>
-    <div class="linea-card-desc">Orégano, albahaca, romero, tomillo, laurel, perejil.</div>
-    <div class="pres-chips"><span class='pres-chip'>25g x50</span><span class='pres-chip'>500g</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-hierbas" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="condimentos" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/sobre-adobo-pizza.png" alt="Condimentos Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#8E4735"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#8E4735">Condimentos</div>
-    <div class="linea-card-name">Condimentos</div>
-    <div class="linea-card-desc">Mezclas equilibradas para aves, arroz, pizzas, guisos.</div>
-    <div class="pres-chips"><span class='pres-chip'>25g x50</span><span class='pres-chip'>500g</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-condimentos" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="deshidratados" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/sobre-ajo-polvo.png" alt="Deshidratados Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#7A6830"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#7A6830">Deshidratados</div>
-    <div class="linea-card-name">Deshidratados</div>
-    <div class="linea-card-desc">Ajo, cebolla, chimichurri, provenzal deshidratados.</div>
-    <div class="pres-chips"><span class='pres-chip'>25g x50</span><span class='pres-chip'>500g</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-deshidratados" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="salsas" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/frasco-chimichurri.png" alt="Salsas Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#C0390F"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#C0390F">Salsas</div>
-    <div class="linea-card-name">Salsas</div>
-    <div class="linea-card-desc">Chimichurri y provenzal líquidos, salsa blanca.</div>
-    <div class="pres-chips"><span class='pres-chip'>250cc x12</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-salsas" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="reposteria" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/sobre-coco.png" alt="Repostería Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#C0AE6C"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#C0AE6C">Repostería</div>
-    <div class="linea-card-name">Repostería</div>
-    <div class="linea-card-desc">Coco, azúcar impalpable, vainilla, grageas, fécula y más.</div>
-    <div class="pres-chips"><span class='pres-chip'>25g x50</span><span class='pres-chip'>200g</span><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-reposteria" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="instantaneos" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/caja-pure-papas.png" alt="Instantáneos Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#E8A000"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#E8A000">Instantáneos</div>
-    <div class="linea-card-name">Instantáneos</div>
-    <div class="linea-card-desc">Puré de papas, sopas deshidratadas y caldo gallina.</div>
-    <div class="pres-chips"><span class='pres-chip'>100g x50</span><span class='pres-chip'>65g x5 sobres</span></div>
-    <a href="productos.html#prod-instantaneos" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div><div class="linea-card fi" data-cat="postres" style="display:flex">
-  <div class="linea-card-img"><img src="assets/img/productos/caja-gelatina.png" alt="Postres Centurión" loading="lazy"></div>
-  <div class="linea-card-bar" style="background:#9B4A9B"></div>
-  <div class="linea-card-body">
-    <div class="linea-card-tag" style="color:#9B4A9B">Postres</div>
-    <div class="linea-card-name">Postres</div>
-    <div class="linea-card-desc">Flan, postre en polvo y gelatinas saborizadas.</div>
-    <div class="pres-chips"><span class='pres-chip'>1 Kg</span></div>
-    <a href="productos.html#prod-postres" class="linea-card-link">Ver productos &#8594;</a>
-  </div>
-</div></div>
     <div class="lineas-footer fi">
-      <p style="font-size:12px;color:var(--muted)">8 líneas · +100 SKUs disponibles · Sin precios en la web</p>
+      <p style="font-size:12px;color:var(--muted)">4 líneas comerciales · <span data-cuenta="total">76</span> productos · Sin precios en la web</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
-        <a href="productos.html" class="btn btn-primary">Ver catálogo completo</a>
-        <a href="formulario-de-contacto/?origen=index" class="btn btn-outline">Solicitar catálogo PDF</a>
+        <a href="productos.html" class="btn btn-primary">Ver todos los productos</a>
+        <a href="formulario-de-contacto/?origen=index" class="btn btn-outline">Solicitar catálogo</a>
       </div>
     </div>
   </div>
@@ -731,7 +686,7 @@ footer{background:#111009;padding:52px 0 24px}
   <div><h4>Marca con más de 60 años</h4><p>Una marca que el consumidor ya conoce, presente en los principales canales del país desde 1959.</p></div>
 </div><div class="dist-ben fi">
   <div class="dist-ben-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
-  <div><h4>Más de 100 productos</h4><p>8 líneas completas para cualquier canal: especias, hierbas, condimentos, salsas, repostería, instantáneos.</p></div>
+  <div><h4>76 productos en 4 líneas</h4><p>Especias y condimentos, Instantáneos, Repostería y Postres, con presentaciones para cada canal.</p></div>
 </div><div class="dist-ben fi">
   <div class="dist-ben-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
   <div><h4>Stock permanente</h4><p>Producción propia y abastecimiento constante para cumplir con tus pedidos.</p></div>
@@ -743,7 +698,7 @@ footer{background:#111009;padding:52px 0 24px}
   <div><h4>Zonas disponibles en todo el país</h4><p>Cobertura en GBA y expansión al interior. Hay zonas disponibles para nuevos representantes.</p></div>
 </div><div class="dist-ben fi">
   <div class="dist-ben-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-  <div><h4>Catálogo y soporte comercial</h4><p>Catálogo completo con todas las líneas y materiales de soporte para tu gestión.</p></div>
+  <div><h4>Soluciones de exhibición</h4><p>Estanterías y exhibidores para ordenar y dar visibilidad a los productos en el punto de venta. <a href="distribuidores.html#soluciones-exhibicion" style="color:var(--tierra);font-weight:600">Conocelas &#8594;</a></p></div>
 </div></div>
       <div class="form-wrap fi">
         <div class="form-title">Consultanos sin compromiso</div>
@@ -777,7 +732,7 @@ footer{background:#111009;padding:52px 0 24px}
     <div class="fi">
       <div class="eyebrow" style="color:var(--mostaza);text-align:center;display:block;margin-bottom:10px">Empeza hoy</div>
       <h2>¿Querés incorporar Centurión a tu negocio?</h2>
-      <p>Contactanos y en poco tiempo podés estar vendiendo más de 100 productos con una marca que ya tiene más de seis décadas en el mercado argentino.</p>
+      <p>Contactanos y en poco tiempo podés estar vendiendo 76 productos en 4 líneas con una marca que ya tiene más de seis décadas en el mercado argentino.</p>
       <div class="cta-btns">
         <a href="https://api.whatsapp.com/send?phone=5491163787553&text=Hola!+Quiero+información+sobre+Productos+Centurión." target="_blank" class="btn btn-wa btn-lg">Hablar por WhatsApp</a>
         <a href="formulario-de-contacto/?origen=index" class="btn btn-naranja btn-lg">Solicitar catálogo</a>
@@ -812,14 +767,10 @@ footer{background:#111009;padding:52px 0 24px}
         <a href="distribuidores.html">Distribuidores</a><a href="contacto.html">Contacto</a>
       </div>
       <div class="foot-col"><h4>Líneas de productos</h4>
-        <a href="productos.html#prod-especias">Especias</a>
-        <a href="productos.html#prod-hierbas">Hierbas aromáticas</a>
-        <a href="productos.html#prod-condimentos">Condimentos</a>
-        <a href="productos.html#prod-deshidratados">Deshidratados</a>
-        <a href="productos.html#prod-salsas">Salsas</a>
-        <a href="productos.html#prod-reposteria">Repostería</a>
-        <a href="productos.html#prod-instantaneos">Instantáneos</a>
-        <a href="productos.html#prod-postres">Postres y gelatinas</a>
+        <a href="productos.html#especias">Especias y condimentos</a>
+        <a href="productos.html#instantaneos">Instantáneos</a>
+        <a href="productos.html#reposteria">Repostería</a>
+        <a href="productos.html#postres">Postres</a>
       </div>
       <div class="foot-col"><h4>Contacto</h4>
         <a href="tel:+541144864495">011-4486-4495</a>
@@ -849,14 +800,8 @@ function heroGoTo(n){
 function heroSlide(d){cur=(cur+d+tot)%tot;heroGoTo(cur);resetT()}
 function resetT(){clearInterval(t);t=setInterval(()=>heroSlide(1),5500)}
 resetT()
-function filterCat(cat,btn){
-  document.querySelectorAll('.cat-tab').forEach(b=>b.classList.remove('active'))
-  btn.classList.add('active')
-  document.querySelectorAll('.linea-card').forEach(c=>{
-    c.style.display=(cat==='all'||c.dataset.cat===cat)?'flex':'none'
-  })
-}
 </script>
+<script src="assets/js/catalogo-productos.js" defer></script>
 <script>
 window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>40)},{passive:true})
 document.getElementById('ham').addEventListener('click',()=>{document.getElementById('mob-nav').classList.toggle('open')})
