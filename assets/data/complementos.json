@@ -1,0 +1,148 @@
+{
+ "_info": "Complementos comerciales (NO son productos alimenticios). Se muestran solo en distribuidores.html, sección 'Soluciones de exhibición y apoyo comercial'. estado: activo | en-desarrollo | inactivo (solo 'activo' se publica). Textos tomados de las fichas existentes de cada exhibidor; no agregar datos técnicos sin validar.",
+ "seccion": {
+  "titulo": "Soluciones de exhibición y apoyo comercial",
+  "intro": "Acompañamos a nuestros clientes con soluciones de exhibición que facilitan la organización de los productos, mejoran su visibilidad en los puntos de venta y contribuyen a aprovechar mejor los espacios comerciales.",
+  "color": "#8E4735"
+ },
+ "grupos": [
+  {
+   "id": "estanterias",
+   "nombre": "Estanterías",
+   "descripcion": "Soluciones de exhibición que permiten organizar y presentar nuestros productos en los espacios comerciales.",
+   "estado": "activo",
+   "codigo": "6205"
+  },
+  {
+   "id": "mostrador",
+   "nombre": "Exhibidores de mostrador",
+   "descripcion": "Formatos compactos pensados para mejorar la presencia de nuestros productos en mostradores y sectores de atención al público.",
+   "estado": "activo",
+   "codigo": "6204"
+  },
+  {
+   "id": "pie",
+   "nombre": "Exhibidores de pie",
+   "descripcion": "Soluciones de exhibición vertical que permiten aprovechar el espacio comercial y dar mayor visibilidad a los productos.",
+   "estado": "activo",
+   "codigo": "6203"
+  },
+  {
+   "id": "pop",
+   "nombre": "Materiales para puntos de venta",
+   "descripcion": "Materiales publicitarios para acompañar la exhibición de nuestros productos.",
+   "estado": "en-desarrollo",
+   "codigo": ""
+  }
+ ],
+ "items": [
+  {
+   "id": "estanteria-piso-mayoristas",
+   "grupo": "estanterias",
+   "nombre": "Estantería de Piso para Mayoristas",
+   "canal": "Mayoristas · Depósitos",
+   "descripcion": "Exhibidor de piso de doble cuerpo con cartelería de marca en ambas caras. Alta capacidad para toda la línea de especias y condimentos. Para pasillos amplios de almacenes mayoristas y depósitos.",
+   "tags": [
+    "Depósitos mayoristas",
+    "Alto volumen",
+    "Doble cara"
+   ],
+   "imagen": "assets/img/exhibidores/estanteria.jpg",
+   "ficha": "exhibidor-estanteria.html",
+   "estado": "activo"
+  },
+  {
+   "id": "exhibidor-mesa-mediano",
+   "grupo": "mostrador",
+   "nombre": "Exhibidor de Mesa Mediano",
+   "canal": "Dietéticas · Almacenes",
+   "descripcion": "Compacto para apoyar en mostrador. Cartelería incluida, reposición frontal. 20 posiciones en 5 hileras de ganchos. Para locales con espacio reducido que quieren exponer toda la línea.",
+   "tags": [
+    "Dietéticas",
+    "Almacenes",
+    "20 ganchos"
+   ],
+   "imagen": "assets/img/exhibidores/exhibidor-de-mesa.jpg",
+   "ficha": "exhibidor-de-mesa.html",
+   "estado": "activo"
+  },
+  {
+   "id": "exhibidor-mediano-piso",
+   "grupo": "pie",
+   "nombre": "Exhibidor Mediano de Piso",
+   "canal": "Supermercados · Carnicerías",
+   "descripcion": "Exhibidor metálico con cartelería superior de marca. Más de 20 referencias. Estructura robusta para tráfico intenso. Ideal para góndola central, lateral o junto a la carnicería.",
+   "tags": [
+    "Supermercados",
+    "Carnicerías",
+    "+20 referencias"
+   ],
+   "imagen": "assets/img/exhibidores/exhibidor-mediano.jpg",
+   "ficha": "exhibidor-mediano.html",
+   "estado": "activo"
+  },
+  {
+   "id": "exhibidor-piso-estante",
+   "grupo": "pie",
+   "nombre": "Exhibidor de Piso con Estante Superior",
+   "canal": "Supermercados · Cadenas",
+   "descripcion": "5 niveles de ganchos más estante superior para productos de mayor tamaño. Cartelería destacada. Para góndola principal o cabecera de pasillo en grandes superficies.",
+   "tags": [
+    "Supermercados",
+    "Cadenas",
+    "+25 referencias"
+   ],
+   "imagen": "assets/img/exhibidores/exhibidor-con-estante.jpg",
+   "ficha": "exhibidor-con-estante.html",
+   "estado": "activo"
+  },
+  {
+   "id": "cenefas",
+   "grupo": "pop",
+   "nombre": "Cenefas y frentes de góndola",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "wobblers",
+   "grupo": "pop",
+   "nombre": "Wobblers",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "stoppers",
+   "grupo": "pop",
+   "nombre": "Stoppers",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "flejes",
+   "grupo": "pop",
+   "nombre": "Flejes",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "cabezales",
+   "grupo": "pop",
+   "nombre": "Cabezales",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "carteleria",
+   "grupo": "pop",
+   "nombre": "Cartelería promocional",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "lanzamientos",
+   "grupo": "pop",
+   "nombre": "Materiales de lanzamiento de productos",
+   "estado": "en-desarrollo"
+  },
+  {
+   "id": "otros-pop",
+   "grupo": "pop",
+   "nombre": "Otros elementos POP",
+   "estado": "en-desarrollo"
+  }
+ ]
+}
