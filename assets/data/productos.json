@@ -225,7 +225,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -235,7 +235,7 @@
      "unidades": 50,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 25 g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
      "granel": false
     },
     {
@@ -525,7 +525,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -535,7 +535,7 @@
      "unidades": 50,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 25 g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
      "granel": false
     },
     {
@@ -983,7 +983,7 @@
      "unidades": 50,
      "contenido": 50,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 50 g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
      "granel": false
     },
     {
@@ -1067,7 +1067,7 @@
      "unidades": 50,
      "contenido": 50,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 50 g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
      "granel": false
     },
     {
@@ -1151,7 +1151,7 @@
      "unidades": 50,
      "contenido": 50,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 50 g",
+     "etiqueta": "Caja de 50 sobres de 50 g",
      "granel": false
     },
     {
@@ -1373,7 +1373,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -1383,7 +1383,7 @@
      "unidades": 50,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 25 g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
      "granel": false
     },
     {
@@ -1447,7 +1447,7 @@
      "unidades": 10,
      "contenido": 10,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 10 g",
+     "etiqueta": "Caja de 10 sobres de 10 g",
      "granel": false
     },
     {
@@ -1457,7 +1457,7 @@
      "unidades": 50,
      "contenido": 10,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 10 g",
+     "etiqueta": "Caja de 50 sobres de 10 g",
      "granel": false
     },
     {
@@ -1521,7 +1521,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -1703,7 +1703,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -2373,7 +2373,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -2559,7 +2559,7 @@
      "unidades": 12,
      "contenido": 250,
      "unidad": "cc",
-     "etiqueta": "Caja de 12 × 250 cc",
+     "etiqueta": "Caja de 12 botellas de 250 cc",
      "granel": false
     }
    ]
@@ -2751,7 +2751,7 @@
      "unidades": 10,
      "contenido": 100,
      "unidad": "g",
-     "etiqueta": "Caja de 10 sobres de 100 g",
+     "etiqueta": "Caja de 10 paquetes de 100 g",
      "granel": false
     },
     {
@@ -2761,7 +2761,7 @@
      "unidades": 50,
      "contenido": 100,
      "unidad": "g",
-     "etiqueta": "Caja de 50 sobres de 100 g",
+     "etiqueta": "Caja de 50 paquetes de 100 g",
      "granel": false
     },
     {
@@ -2933,7 +2933,7 @@
      "unidades": 10,
      "contenido": 10,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 10 g",
+     "etiqueta": "Caja de 10 sobres de 10 g",
      "granel": false
     },
     {
@@ -2967,7 +2967,7 @@
      "unidades": 10,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 25 g",
+     "etiqueta": "Caja de 10 sobres de 25 g",
      "granel": false
     },
     {
@@ -2977,7 +2977,7 @@
      "unidades": 50,
      "contenido": 25,
      "unidad": "g",
-     "etiqueta": "Caja de 50 × 25 g",
+     "etiqueta": "Caja de 50 sobres de 25 g",
      "granel": false
     },
     {
@@ -3041,7 +3041,7 @@
      "unidades": 10,
      "contenido": 10,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 10 g",
+     "etiqueta": "Caja de 10 sobres de 10 g",
      "granel": false
     },
     {
@@ -3085,7 +3085,7 @@
      "unidades": 10,
      "contenido": 10,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 10 g",
+     "etiqueta": "Caja de 10 sobres de 10 g",
      "granel": false
     },
     {
@@ -3129,7 +3129,7 @@
      "unidades": 12,
      "contenido": 28,
      "unidad": "cc",
-     "etiqueta": "Caja de 12 × 28 cc",
+     "etiqueta": "Caja de 12 botellas de 28 cc",
      "granel": false
     },
     {
@@ -3139,7 +3139,7 @@
      "unidades": 24,
      "contenido": 28,
      "unidad": "cc",
-     "etiqueta": "Caja de 24 × 28 cc",
+     "etiqueta": "Caja de 24 botellas de 28 cc",
      "granel": false
     },
     {
@@ -3149,7 +3149,7 @@
      "unidades": 12,
      "contenido": 100,
      "unidad": "cc",
-     "etiqueta": "Caja de 12 × 100 cc",
+     "etiqueta": "Caja de 12 botellas de 100 cc",
      "granel": false
     },
     {
@@ -3159,7 +3159,7 @@
      "unidades": 24,
      "contenido": 100,
      "unidad": "cc",
-     "etiqueta": "Caja de 24 × 100 cc",
+     "etiqueta": "Caja de 24 botellas de 100 cc",
      "granel": false
     },
     {
@@ -3169,7 +3169,7 @@
      "unidades": 12,
      "contenido": 250,
      "unidad": "cc",
-     "etiqueta": "Caja de 12 × 250 cc",
+     "etiqueta": "Caja de 12 botellas de 250 cc",
      "granel": false
     },
     {
@@ -3519,11 +3519,11 @@
     {
      "codigo": "4519",
      "presentacion_original": "10 Kg",
-     "formato": "caja",
+     "formato": "bolsa",
      "unidades": 1,
      "contenido": 10,
      "unidad": "kg",
-     "etiqueta": "Caja de 10 kg",
+     "etiqueta": "Bolsa de 10 kg",
      "granel": true
     }
    ]
@@ -3547,7 +3547,7 @@
      "unidades": 10,
      "contenido": 200,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 200 g",
+     "etiqueta": "Caja de 10 paquetes de 200 g",
      "granel": false
     },
     {
@@ -3557,7 +3557,7 @@
      "unidades": 10,
      "contenido": 500,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 500 g",
+     "etiqueta": "Caja de 10 paquetes de 500 g",
      "granel": false
     },
     {
@@ -3601,7 +3601,7 @@
      "unidades": 10,
      "contenido": 200,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 200 g",
+     "etiqueta": "Caja de 10 paquetes de 200 g",
      "granel": false
     },
     {
@@ -3719,7 +3719,7 @@
      "unidades": 10,
      "contenido": 200,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 200 g",
+     "etiqueta": "Caja de 10 paquetes de 200 g",
      "granel": false
     },
     {
@@ -3773,7 +3773,7 @@
      "unidades": 10,
      "contenido": 200,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 200 g",
+     "etiqueta": "Caja de 10 paquetes de 200 g",
      "granel": false
     },
     {
@@ -3827,7 +3827,7 @@
      "unidades": 10,
      "contenido": 200,
      "unidad": "g",
-     "etiqueta": "Caja de 10 × 200 g",
+     "etiqueta": "Caja de 10 paquetes de 200 g",
      "granel": false
     },
     {

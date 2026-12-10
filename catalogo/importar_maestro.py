@@ -219,6 +219,28 @@ FORMATOS = OrderedDict([
 ])
 
 
+def gramos(peso, u):
+    return (peso or 0) * (1000 if u in ("kg", "L") else 1)
+
+
+def envase_interno(env, peso, u):
+    """Regla comercial validada (10/12/2026) para lo que va dentro de una caja:
+    líquidos -> botellas; hasta 99 g -> sobres; de 100 g a 1 kg -> paquetes;
+    10 kg o más -> bolsas. Fuera de esos rangos no se nombra el envase."""
+    if env == "botella" or u in ("cc", "ml", "L"):
+        return "botellas"
+    g = gramos(peso, u)
+    if u not in ("g", "kg") or not g:
+        return None
+    if g < 100:
+        return "sobres"
+    if g <= 1000:
+        return "paquetes"
+    if g >= 10000:
+        return "bolsas"
+    return None
+
+
 def presentacion(r):
     """Normaliza una fila del CSV en una presentación comercial."""
     tipo = r["TIPO_ENVASE"].strip().lower()
@@ -240,17 +262,15 @@ def presentacion(r):
             p.update(formato="caja", unidades=cant, contenido=peso, unidad="unidades",
                      etiqueta=f"Caja de {cant} sobres de {peso} unidades" if env == "bobina" else f"Caja de {cant} × {peso} unidades")
         else:
-            env_txt = {"bobina": "sobres", "botella": "botellas"}.get(env)
-            if env_txt == "sobres" and (peso or 0) > 100:
-                env_txt = None  # más de 100 g: no se asume "sobre"
-            if env_txt:
-                et = f"Caja de {cant} {env_txt} de {fmt(peso)} {u}"
-            else:
-                et = f"Caja de {cant} × {fmt(peso)} {u}"
+            env_txt = envase_interno(env, peso, u)
+            et = f"Caja de {cant} {env_txt} de {fmt(peso)} {u}" if env_txt else f"Caja de {cant} × {fmt(peso)} {u}"
             p.update(formato="caja", unidades=cant, contenido=peso, unidad=u, etiqueta=et)
-    elif tipo.startswith("caja"):  # caja de una sola unidad a granel (ej. pasas 10 kg)
+    elif tipo.startswith("caja"):  # una sola unidad a granel (ej. pasas 10 kg)
         u = UNIDAD.get(um, um)
-        p.update(formato="caja", unidades=1, contenido=peso, unidad=u, etiqueta=f"Caja de {fmt(peso)} {u}")
+        if gramos(peso, u) >= 10000:  # regla comercial: 10 kg o más es bolsa
+            p.update(formato="bolsa", unidades=1, contenido=peso, unidad=u, etiqueta=f"Bolsa de {fmt(peso)} {u}")
+        else:
+            p.update(formato="caja", unidades=1, contenido=peso, unidad=u, etiqueta=f"Caja de {fmt(peso)} {u}")
     elif tipo.startswith("paquete"):
         u = UNIDAD.get(um, um)
         p.update(formato="paquete", unidades=1, contenido=peso, unidad=u, etiqueta=f"Paquete de {fmt(peso)} {u}")
