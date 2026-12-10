@@ -255,13 +255,16 @@ def presentacion(r):
     if tipo.startswith("estuche"):
         m = re.search(r"(\d+)\s*x\s*([\d,]+)\s*g", r["UNIDAD_MEDIDA"].lower())
         n, c = int(m.group(1)), num(m.group(2))
+        # Confirmado 10/12/2026: los caldos vienen en cubos y las sopas en sobres.
+        nom = r["NOMBRE_PROD"].strip().upper()
+        dentro = "cubos" if nom.startswith("CALDO") else "sobres" if nom.startswith("SOPA") else None
         p.update(formato="estuche", unidades=n, contenido=c, unidad="g",
-                 etiqueta=f"Estuche de {n} × {fmt(c)} g")
+                 etiqueta=f"Estuche de {n} {dentro} de {fmt(c)} g" if dentro else f"Estuche de {n} × {fmt(c)} g")
     elif tipo.startswith("caja") and cant > 1:
         u = UNIDAD.get(um, um)
         if um == "uds":
             p.update(formato="caja", unidades=cant, contenido=peso, unidad="unidades",
-                     etiqueta=f"Caja de {cant} sobres de {peso} unidades" if env == "bobina" else f"Caja de {cant} × {peso} unidades")
+                     etiqueta=f"Caja de {cant} sobres de {peso} unidades")  # nuez moscada: sobres con unidades (10/12/2026)
         else:
             env_txt = envase_interno(env, peso, u)
             et = f"Caja de {cant} {env_txt} de {fmt(peso)} {u}" if env_txt else f"Caja de {cant} × {fmt(peso)} {u}"

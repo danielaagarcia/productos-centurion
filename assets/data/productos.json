@@ -623,7 +623,7 @@
      "unidades": 10,
      "contenido": 2,
      "unidad": "unidades",
-     "etiqueta": "Caja de 10 × 2 unidades",
+     "etiqueta": "Caja de 10 sobres de 2 unidades",
      "granel": false
     },
     {
@@ -633,7 +633,7 @@
      "unidades": 50,
      "contenido": 2,
      "unidad": "unidades",
-     "etiqueta": "Caja de 50 × 2 unidades",
+     "etiqueta": "Caja de 50 sobres de 2 unidades",
      "granel": false
     },
     {
@@ -2583,7 +2583,7 @@
      "unidades": 12,
      "contenido": 9.5,
      "unidad": "g",
-     "etiqueta": "Estuche de 12 × 9,5 g",
+     "etiqueta": "Estuche de 12 cubos de 9,5 g",
      "granel": false
     }
    ]
@@ -2607,7 +2607,7 @@
      "unidades": 12,
      "contenido": 9.5,
      "unidad": "g",
-     "etiqueta": "Estuche de 12 × 9,5 g",
+     "etiqueta": "Estuche de 12 cubos de 9,5 g",
      "granel": false
     }
    ]
@@ -2631,7 +2631,7 @@
      "unidades": 12,
      "contenido": 9.5,
      "unidad": "g",
-     "etiqueta": "Estuche de 12 × 9,5 g",
+     "etiqueta": "Estuche de 12 cubos de 9,5 g",
      "granel": false
     }
    ]
@@ -2655,7 +2655,7 @@
      "unidades": 5,
      "contenido": 13,
      "unidad": "g",
-     "etiqueta": "Estuche de 5 × 13 g",
+     "etiqueta": "Estuche de 5 sobres de 13 g",
      "granel": false
     }
    ]
@@ -2679,7 +2679,7 @@
      "unidades": 5,
      "contenido": 13,
      "unidad": "g",
-     "etiqueta": "Estuche de 5 × 13 g",
+     "etiqueta": "Estuche de 5 sobres de 13 g",
      "granel": false
     }
    ]
@@ -2703,7 +2703,7 @@
      "unidades": 5,
      "contenido": 13,
      "unidad": "g",
-     "etiqueta": "Estuche de 5 × 13 g",
+     "etiqueta": "Estuche de 5 sobres de 13 g",
      "granel": false
     }
    ]
@@ -2727,7 +2727,7 @@
      "unidades": 5,
      "contenido": 13,
      "unidad": "g",
-     "etiqueta": "Estuche de 5 × 13 g",
+     "etiqueta": "Estuche de 5 sobres de 13 g",
      "granel": false
     }
    ]
