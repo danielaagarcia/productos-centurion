@@ -11,7 +11,7 @@
 3. **Extracto de vainilla y provenzal líquido**: sus cajas no tienen tipo de envase en el sistema (se muestran como «Caja de 12 × 250 cc»). Los chimichurris líquidos sí figuran como botellas. ¿Son botellas?
 4. **Caldos**: «Estuche de 12 × 9,5 g»; **sopas**: «Estuche de 5 × 13 g». ¿Cubos o sobres?
 5. **Descripciones por producto**: ninguna validada; las fichas muestran solo nombre, línea, familia, presentaciones, códigos y R.N.P.A.
-6. **Datos públicos**: confirmar que se pueden mostrar los **códigos de producto** y el **R.N.P.A.** en las fichas.
+6. ~~**Datos públicos**~~ — **Confirmado (10/12/2026)**: se muestran los códigos de producto y el R.N.P.A. en las fichas (los 76 tienen R.N.P.A. cargado).
 
 ## Complementos comerciales
 7. El código 6203 (Exhibidor de pie) agrupa en la web dos modelos: «Exhibidor mediano de piso» y «Exhibidor de piso con estante superior». ¿Son el mismo artículo?
