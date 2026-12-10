@@ -4,7 +4,7 @@
 - **No se encontró `Centurion_matriz_editorial_catalogo_v2.xlsx`.** La clasificación (líneas, familias y los 76 productos) se tomó del pedido; los códigos y presentaciones, del CSV `Modelo_capacidad_almacenamiento_v2.xlsm - PRODUCTOS.csv` (versión del 8/12); se contrastó con `Centurion_Catalogo_General_v09.pdf` y coincide. Cuando esté la matriz, comparar.
 
 ## Datos de productos
-1. **Condimento para aves**: en el sistema figura bajo «CONDIMENTO P/ ARROZ». Se tomaron como aves los códigos 1320, 1321, 1333, 1334 y 1335 (serie 13xx); arroz queda con la serie 12xx (1261, 1265, 1273-1275, 1278). Especias surtidas conserva su serie 1300-1318. Aves no tiene bolsa de 10 kg. Confirmar.
+1. ~~**Condimento para aves**~~ — **Confirmado (10/12/2026)** con el listado del sistema: aves = 1320, 1321, 1333, 1334, 1335; arroz = 1261, 1265, 1273, 1274, 1275, 1278. Coincide con lo cargado. Aves no tiene bolsa de 10 kg.
 2. **Tipo de unidad dentro de las cajas**: se escribe «sobres» solo cuando el sistema indica envase *Bobina* (y hasta 100 g) y «botellas» cuando indica *Botella*. En el resto se muestra, por ejemplo, «Caja de 10 × 10 g» sin nombrar la unidad. Confirmar si corresponde «sobres», «pouches» u otra en:
    - envase *Pouche*: ajo en polvo, azúcar negra, canela en rama, canela molida, cebolla deshidratada, clavo de olor (grano y molido), cúrcuma, fécula de maíz, fécula de mandioca, harina de arroz, laurel en hojas, laurel molido, nuez moscada en grano, pesto, romero y algunas cajas de pimienta blanca y negra;
    - azúcar impalpable 10 × 200 g y 10 × 500 g (*Bobina*, pero más de 100 g).

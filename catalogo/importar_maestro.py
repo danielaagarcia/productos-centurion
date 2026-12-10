@@ -68,6 +68,7 @@ LINEAS = [
 # ---------------------------------------------------------------------------
 # Bajo "CONDIMENTO P/ ARROZ" el sistema mezcla dos productos: la serie 13xx
 # (1320-1335) es el condimento para aves; la serie 12xx es el de arroz.
+# Confirmado con el listado del sistema (10/12/2026).
 # (Especias surtidas tiene su propia serie 1300-1318 bajo otro nombre.)
 SERIE_1300 = lambda c: 1300 <= c < 1400
 NO_1300 = lambda c: not SERIE_1300(c)
