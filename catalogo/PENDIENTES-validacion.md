@@ -5,7 +5,7 @@
 
 ## Datos de productos
 1. ~~**Condimento para aves**~~ — **Confirmado (10/12/2026)** con el listado del sistema: aves = 1320, 1321, 1333, 1334, 1335; arroz = 1261, 1265, 1273, 1274, 1275, 1278. Coincide con lo cargado. Aves no tiene bolsa de 10 kg.
-2. ~~**Tipo de unidad dentro de las cajas**~~ — **Confirmado (10/12/2026)**, regla comercial: hasta 99 g → sobres; de 100 g a 1 kg → paquetes; 10 kg o más → bolsas; líquidos (vainilla, chimichurris líquidos, provenzal líquido, caramelo) → botellas. Aplicada en `importar_maestro.py` (`envase_interno`). Las pasas de 10 kg pasan de «Caja» a «Bolsa de 10 kg». **Queda abierto:** nuez moscada en grano se vende por unidades («Caja de 10 × 2 unidades»), la regla por peso no la cubre: ¿sobres?
+2. ~~**Tipo de unidad dentro de las cajas**~~ — **Confirmado (10/12/2026)**, regla comercial: hasta 99 g → sobres; de 100 g a 1 kg → paquetes; 10 kg o más → bolsas; líquidos (vainilla, chimichurris líquidos, provenzal líquido, caramelo) → botellas. Aplicada en `importar_maestro.py` (`envase_interno`). Excepción: las pasas de uva de 10 kg se venden en **caja** (único producto de 10 kg en caja); se muestran como «Caja de 10 kg». **Queda abierto:** nuez moscada en grano se vende por unidades («Caja de 10 × 2 unidades»), la regla por peso no la cubre: ¿sobres?
 3. ~~**Extracto de vainilla y provenzal líquido**~~ — **Confirmado (10/12/2026)**: son botellas (incluido en la regla del punto 2).
 4. **Caldos**: «Estuche de 12 × 9,5 g»; **sopas**: «Estuche de 5 × 13 g». ¿Cubos o sobres?
 5. **Descripciones por producto**: ninguna validada; las fichas muestran solo nombre, línea, familia, presentaciones, códigos y R.N.P.A.

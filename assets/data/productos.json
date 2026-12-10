@@ -3519,11 +3519,11 @@
     {
      "codigo": "4519",
      "presentacion_original": "10 Kg",
-     "formato": "bolsa",
+     "formato": "caja",
      "unidades": 1,
      "contenido": 10,
      "unidad": "kg",
-     "etiqueta": "Bolsa de 10 kg",
+     "etiqueta": "Caja de 10 kg",
      "granel": true
     }
    ]

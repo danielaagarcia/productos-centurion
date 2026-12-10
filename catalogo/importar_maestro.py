@@ -266,12 +266,11 @@ def presentacion(r):
             env_txt = envase_interno(env, peso, u)
             et = f"Caja de {cant} {env_txt} de {fmt(peso)} {u}" if env_txt else f"Caja de {cant} × {fmt(peso)} {u}"
             p.update(formato="caja", unidades=cant, contenido=peso, unidad=u, etiqueta=et)
-    elif tipo.startswith("caja"):  # una sola unidad a granel (ej. pasas 10 kg)
+    elif tipo.startswith("caja"):  # una sola unidad a granel
+        # Pasas de uva 10 kg: es el único producto que se vende en caja de 10 kg
+        # (confirmado 10/12/2026); no se le aplica la regla "10 kg o más = bolsa".
         u = UNIDAD.get(um, um)
-        if gramos(peso, u) >= 10000:  # regla comercial: 10 kg o más es bolsa
-            p.update(formato="bolsa", unidades=1, contenido=peso, unidad=u, etiqueta=f"Bolsa de {fmt(peso)} {u}")
-        else:
-            p.update(formato="caja", unidades=1, contenido=peso, unidad=u, etiqueta=f"Caja de {fmt(peso)} {u}")
+        p.update(formato="caja", unidades=1, contenido=peso, unidad=u, etiqueta=f"Caja de {fmt(peso)} {u}")
     elif tipo.startswith("paquete"):
         u = UNIDAD.get(um, um)
         p.update(formato="paquete", unidades=1, contenido=peso, unidad=u, etiqueta=f"Paquete de {fmt(peso)} {u}")
