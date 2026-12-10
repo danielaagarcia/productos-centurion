@@ -22,8 +22,8 @@
 12. Las imágenes de líneas de la home (`assets/img/lineas/`) son **composiciones provisorias**: un fondo generado con IA más los sobres reales montados. Postres no tiene foto: se resolvió con un bloque de color. Reemplazar por fotografía publicitaria definitiva cuando exista.
 
 ## Identidad y catálogo
-13. **Fertigo Pro**: el archivo `assets/fonts/FertigoPro-Regular.woff2` ya estaba en el sitio y ahora se usa en los nombres de líneas y productos (con Roboto Slab como alternativa). Confirmar que la licencia incluye uso web. Si no, borrar el `@font-face` y queda Roboto Slab.
-14. **Catálogo PDF**: el botón de descarga quedó oculto. Los PDF anteriores (`assets/catalogo/`) usan la clasificación vieja y el v09 todavía tiene fotos pendientes. Cuando esté el definitivo, cargar su ruta en `productos.json` → `catalogo_pdf.general`.
+13. ~~**Fertigo Pro**~~ — **Confirmado (10/12/2026)**: la licencia cubre el uso web.
+14. ~~**Catálogo PDF**~~ — **Resuelto (10/12/2026)**: se publica el Catálogo General v09 como `assets/catalogo/catalogo-centurion-general.pdf`; el botón «Descargar catálogo PDF» de Productos queda visible. Para actualizarlo, reemplazar ese archivo con el mismo nombre.
 
 ## Fuera de la web (atención)
 15. En la carpeta de subida `centurion-proximamente/assets/img/logos/` hay dos CSV del sistema (PRODUCTOS y Lineas) con EAN y R.N.P.A. **No deben subirse al servidor.**

@@ -180,8 +180,9 @@ IMAGENES = {
 # Catálogos PDF para descargar (vacío = no se ofrece el botón).
 CATALOGO_PDF = OrderedDict([
     ("_nota", "Ruta del catálogo general en PDF que se ofrece para descargar. Vacío = no se muestra el botón. "
-              "El catálogo anterior (assets/catalogo/catalogo-centurion-completo.pdf) usa la clasificación vieja de 8 líneas."),
-    ("general", ""),
+              "Para actualizarlo, reemplazar el archivo manteniendo el nombre. Actual: Catálogo General v09 (validado 10/12/2026). "
+              "Los PDF anteriores (catalogo-centurion-completo/resumido.pdf) usan la clasificación vieja de 8 líneas."),
+    ("general", "assets/catalogo/catalogo-centurion-general.pdf"),
     ("granel", ""),
 ])
 

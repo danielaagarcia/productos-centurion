@@ -1,8 +1,8 @@
 {
  "_info": "Maestro de productos del sitio. Fuente única para productos.html, la home y el catálogo PDF. estado: activo | en-desarrollo | inactivo (solo 'activo' se publica). imagen_estado: real | pendiente. granel: presentación apta para la futura sección 'Centurión a granel'.",
  "catalogo_pdf": {
-  "_nota": "Ruta del catálogo general en PDF que se ofrece para descargar. Vacío = no se muestra el botón. El catálogo anterior (assets/catalogo/catalogo-centurion-completo.pdf) usa la clasificación vieja de 8 líneas.",
-  "general": "",
+  "_nota": "Ruta del catálogo general en PDF que se ofrece para descargar. Vacío = no se muestra el botón. Para actualizarlo, reemplazar el archivo manteniendo el nombre. Actual: Catálogo General v09 (validado 10/12/2026). Los PDF anteriores (catalogo-centurion-completo/resumido.pdf) usan la clasificación vieja de 8 líneas.",
+  "general": "assets/catalogo/catalogo-centurion-general.pdf",
   "granel": ""
  },
  "formatos": [
